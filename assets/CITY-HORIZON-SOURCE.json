@@ -1,0 +1,16 @@
+{
+  "id": "city-horizon-v1",
+  "assetType": "original AI-generated generic city horizon cutout",
+  "realWorldSurvey": false,
+  "description": "Generic atmospheric city background only. Not surveyed Aksu or true campus adjacency.",
+  "licenseProvenance": "Original generated project artwork; not claimed to be third-party CC0. Existing sky source/license is unchanged and outside this asset.",
+  "createdUTC": "2026-10-15T22:28:51Z",
+  "technicalDerivative": "ImageMagick resize to 2048×512 normalized UV texture; WebP quality 88, alpha-quality 100. No painted edit or color masking. Renderer uses original normalized UV layout, so texture aspect resize does not alter displayed geometry.",
+  "delivery": {
+    "path": "city-horizon.webp",
+    "bytes": 95952,
+    "sha256": "fbec1ada638511e81106501f4204fd447af577564fe28014304813f7e8d7a628"
+  },
+  "authoring": "Original AI-generated project artwork; no third-party source photograph imported.",
+  "limitation": "Atmospheric horizon only; not a factual depiction of Aksu or surrounding streets."
+}

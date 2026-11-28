@@ -1,0 +1,7 @@
+// Pure geometry helpers, shared by browser and repeatable Node checks.
+export function inRing(x,z,ring){let inside=false;for(let i=0,j=ring.length-1;i<ring.length;j=i++){const a=ring[i],b=ring[j];if((a[1]>z)!==(b[1]>z)&&x<(b[0]-a[0])*(z-a[1])/(b[1]-a[1])+a[0])inside=!inside;}return inside;}
+export function inPolygon(x,z,rings){return !!rings.length&&inRing(x,z,rings[0])&&!rings.slice(1).some(r=>inRing(x,z,r));}
+export function segmentDistance(x,z,a,b){const dx=b[0]-a[0],dz=b[1]-a[1],l=dx*dx+dz*dz,t=l?Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[1])*dz)/l)):0;return Math.hypot(x-a[0]-t*dx,z-a[1]-t*dz);}
+export function nearPolygon(x,z,rings,radius){if(inPolygon(x,z,rings))return true;return rings.some(r=>r.some((a,i)=>i>0&&segmentDistance(x,z,a,r[i-1])<radius));}
+export function blocked(x,z,nav,radius=.5){if(!Number.isFinite(x)||!Number.isFinite(z))return true;if(nav.boundary?.length&&!nav.boundary.some(p=>inPolygon(x,z,p)))return true;for(const o of nav.obstacles||[]){const b=o.bounds;if(b&&(x<b[0]-radius||z<b[1]-radius||x>b[2]+radius||z>b[3]+radius))continue;if(o.polygons.some(p=>nearPolygon(x,z,p,radius)))return true;}return (nav.water||[]).some(p=>nearPolygon(x,z,p,radius));}
+export function moveWithCollision(position,dx,dz,nav,radius=.5){const p=[...position],steps=Math.max(1,Math.ceil(Math.hypot(dx,dz)/.35));dx/=steps;dz/=steps;for(let i=0;i<steps;i++){if(!blocked(p[0]+dx,p[2]+dz,nav,radius)){p[0]+=dx;p[2]+=dz;}else{if(!blocked(p[0]+dx,p[2],nav,radius))p[0]+=dx;if(!blocked(p[0],p[2]+dz,nav,radius))p[2]+=dz;}}return p;}

@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "revision": "ground44b-national-flag-direction-and-diameters",
+  "sourceGLBBytes": 202292,
+  "sourceGLBSHA256": "686e502277946915eead17037efe4057f714520fb05f776a1789d18bc6946c98",
+  "glbFile": "national_flagpole_ground44b.glb",
+  "hideCoreFeatureIds": [],
+  "expectedCorePrimitiveCounts": {},
+  "addedFeatureIds": [
+    "xjit-ground44-flag-base-lower",
+    "xjit-ground44-flag-base-upper",
+    "xjit-ground44-flag-base-anchorplate",
+    "xjit-ground44-base-bolt-0",
+    "xjit-ground44-base-bolt-1",
+    "xjit-ground44-base-bolt-2",
+    "xjit-ground44-base-bolt-3",
+    "xjit-ground44-tapered-flagpole",
+    "xjit-ground44-flagpole-finial",
+    "xjit-ground44-white-hoist-sleeve",
+    "xjit-ground44-hoist-clip-0",
+    "xjit-ground44-hoist-clip-1",
+    "xjit-ground44-halyard-0",
+    "xjit-ground44-halyard-1",
+    "xjit-ground44-halyard-cleat",
+    "xjit-ground44-static-flag-red",
+    "xjit-ground44-static-five-stars"
+  ],
+  "expectedAddedPrimitiveCounts": {
+    "xjit-ground44-flag-base-lower": 1,
+    "xjit-ground44-flag-base-upper": 1,
+    "xjit-ground44-flag-base-anchorplate": 1,
+    "xjit-ground44-base-bolt-0": 1,
+    "xjit-ground44-base-bolt-1": 1,
+    "xjit-ground44-base-bolt-2": 1,
+    "xjit-ground44-base-bolt-3": 1,
+    "xjit-ground44-tapered-flagpole": 1,
+    "xjit-ground44-flagpole-finial": 1,
+    "xjit-ground44-white-hoist-sleeve": 1,
+    "xjit-ground44-hoist-clip-0": 1,
+    "xjit-ground44-hoist-clip-1": 1,
+    "xjit-ground44-halyard-0": 1,
+    "xjit-ground44-halyard-1": 1,
+    "xjit-ground44-halyard-cleat": 1,
+    "xjit-ground44-static-flag-red": 1,
+    "xjit-ground44-static-five-stars": 1
+  },
+  "staticFlagLayer": "ground44-national-flag-static",
+  "poleLayer": "ground44-national-flagpole",
+  "flag": {
+    "width": 2.88,
+    "height": 1.92,
+    "hoistTopXYZ": [
+      44.09611468031224,
+      12.260000228881836,
+      -106.62644452744749
+    ],
+    "flyDirectionXZ": [
+      -0.9702957262759965,
+      -0.24192189559966773
+    ],
+    "poleBaseXYZ": [
+      44.23195626593737,
+      0.39,
+      -106.59257635918273
+    ],
+    "poleTopY": 12.39,
+    "poleRadiusMaxM": 0.11,
+    "sleeveWidthM": 0.044,
+    "localAxes": "+X fly,+Y up,+Z obverse normal; u=0 fixed hoist;v=0 top",
+    "staticWindTimeS": 1,
+    "motionSource": "national-flag-motion.js",
+    "physicalClothSimulation": false,
+    "poleTopDiameterM": 0.08,
+    "poleBottomDiameterM": 0.22,
+    "finialDiameterM": 0.22
+  },
+  "texture": {
+    "file": "prc_national_flag_runtime_1200.png",
+    "url": "https://cdn.sayqz.com/campus-tour/20261015-r30-national-flag/prc-national-flag.png",
+    "bytes": 23020,
+    "sha256": "2866884850d58f8bf27484dd9bdb327f0d2c46e7c8688b44bf3b030bff1d9a55",
+    "width": 1200,
+    "height": 800,
+    "masterSVG": "prc_national_flag_official_proportions.svg",
+    "masterPNG": "prc_national_flag_official_proportions.png"
+  },
+  "design": {
+    "aspectRatio": [
+      3,
+      2
+    ],
+    "verified": true,
+    "sources": [
+      "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_5e1206b52a484dfdba6ea8b76d75a7f0.html",
+      "https://www.protocol.gov.hk/sc/flags-emblems-anthem.html",
+      "https://www.protocol.gov.hk/images/natflags.png"
+    ],
+    "grid": [
+      30,
+      20
+    ],
+    "starCenters": [
+      [
+        5,
+        5
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "starOuterRadii": [
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "smallStarTipsPointTowardBigCenter": true,
+    "reverseSideIsNaturalMirror": true,
+    "poleDiameterReference": {
+      "standard": "GB/T 18302-2026",
+      "clause": "4.4.2.2 Table 2, 12000 <= H < 14000 mm",
+      "units": "millimetres; diameters, not radii",
+      "upperDiameterMm": 80,
+      "lowerDiameterMm": 220,
+      "finialDiameterMm": 220,
+      "wallThicknessTableMm": 4,
+      "modeledAsStructuralCertification": false,
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B67343986075538C5C19B83FA1912B7A",
+      "previewURL": "https://openstd.samr.gov.cn/bzgk/std/showGb?type=online&hcno=B67343986075538C5C19B83FA1912B7A&request_locale=zh",
+      "page": 7,
+      "status": "Recommended national standard effective 2026-08-01; selected dimensions for virtual model, campus actual pole not surveyed"
+    }
+  },
+  "location": {
+    "sourceHandle": "50E",
+    "siteXY": [
+      17.131,
+      114.127
+    ],
+    "worldGroundXYZ": [
+      44.23195626593737,
+      0.0,
+      -106.59257635918273
+    ],
+    "sourceGroundObject": "Campus terrain",
+    "userScreenshotLibrary": "libfile_478313aa40288191b01f2d7db3f2e6fd",
+    "positionConfidence": "user identification + CAD recess; pole centred within recess is estimated",
+    "heightConfidence": "12m pole and pedestal dimensions remain estimated, not field measured; selected pole/crown diameters follow GB/T 18302-2026 Table 2 for this height range",
+    "flagSize": "official common288x192cm selected, campus cloth size unmeasured"
+  },
+  "obstacles": [
+    {
+      "id": "ground44-flagpole-plinth",
+      "category": "landmark",
+      "polygons": [
+        [
+          [
+            [
+              43.14096040624928,
+              -105.93703991157403
+            ],
+            [
+              44.88749271354607,
+              -105.50158049949464
+            ],
+            [
+              45.32295212562547,
+              -107.24811280679144
+            ],
+            [
+              43.57641981832868,
+              -107.68357221887084
+            ],
+            [
+              43.14096040624928,
+              -105.93703991157403
+            ]
+          ]
+        ]
+      ],
+      "bounds": [
+        43.14096040624928,
+        -107.68357221887084,
+        45.32295212562547,
+        -105.50158049949464
+      ],
+      "height": 0.43,
+      "walkingGroundYEstimateM": 0.0,
+      "sourceHandle": "50E-native-northern-recess",
+      "polygonNesting": "polygons -> Polygon -> linearRing -> worldXZ"
+    }
+  ],
+  "noGrassBoundaryChange": true,
+  "noYongquanChange": true,
+  "triangleCount": 5540,
+  "directionCorrection": {
+    "basis": "User on-site correction of r30 orientation",
+    "rotationDegrees": 180,
+    "about": "pole vertical centre axis",
+    "textureMirrored": false,
+    "hoistHeightUnchanged": true,
+    "rotatedFeatureIds": [
+      "xjit-ground44-halyard-0",
+      "xjit-ground44-halyard-1",
+      "xjit-ground44-halyard-cleat",
+      "xjit-ground44-hoist-clip-0",
+      "xjit-ground44-hoist-clip-1",
+      "xjit-ground44-static-five-stars",
+      "xjit-ground44-static-flag-red",
+      "xjit-ground44-white-hoist-sleeve"
+    ]
+  }
+}

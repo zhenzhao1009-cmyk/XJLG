@@ -1,0 +1,27 @@
+# Dependencies and local tooling
+node_modules/
+.claude/settings.local.json
+
+# Verification output and working files
+screenshots/
+*.pdf
+*.log
+
+# Local backups of restyled/optimized originals
+*.backup
+*.render-backup
+*.map-backup
+*-backup
+
+# Unused duplicate asset tree
+assets/assets/
+
+# Superseded branding files
+app-icon*.png
+favicon*
+assets/app-icon*.png
+assets/favicon*
+assets/campus-logo-mark.png
+assets/campus-logo-lockup.png
+assets/campus-overview.jpg
+assets/manifest.webmanifest

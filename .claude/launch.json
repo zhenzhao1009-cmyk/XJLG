@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "校园预览",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["serve.mjs", "8188"],
+      "port": 8188
+    },
+    {
+      "name": "校园预览-标线",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["serve.mjs"],
+      "port": 8189
+    }
+  ]
+}

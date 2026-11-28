@@ -1,0 +1,2116 @@
+{
+  "schema": "xjit-open-mouth-goal-collision-v1",
+  "geometryFile": "stadium_patch_ground36.glb",
+  "geometrySHA256": "747fc8359f8e56f195673683f058b1faa9e60712ebfb25887d0f958c9c77d858",
+  "coordinates": "All collision XYZ vertices are final world glTF/THREE XYZ meters with +Y up; 2D uses world XZ. No further rotation.",
+  "mouthPolicy": "Exactly three net walls (left/back/right). No front net or closing segment. Front posts are independent cylinders.",
+  "goals": [
+    {
+      "goalId": "xjit-west-stadium-goal-main-north",
+      "kind": "main",
+      "coordinateSystem": "glTF/THREE world XYZ, meters, +Y up; source \u221214\u00b0 rotation already applied",
+      "frontMouthOpen": true,
+      "frontMouthCenterWorldXYZ": [
+        -400.46040297663353,
+        0.44,
+        120.0404796392558
+      ],
+      "facingIntoPitchWorldXYZ": [
+        -0.2507038247441026,
+        0,
+        0.9680638820221209
+      ],
+      "openingClearWidthM": 7.32,
+      "openingClearHeightM": 2.44,
+      "frontPosts": [
+        {
+          "id": "xjit-west-stadium-goal-main-north-front-post-left",
+          "baseCenterWorldXYZ": [
+            -396.85920534,
+            0.44,
+            120.97309787
+          ],
+          "topCenterWorldXYZ": [
+            -396.85920534,
+            2.94,
+            120.97309787
+          ],
+          "horizontalCenterWorldXZ": [
+            -396.85920534,
+            120.97309787
+          ],
+          "radiusM": 0.06,
+          "verticalExtentWorldY": [
+            0.44,
+            2.94
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        },
+        {
+          "id": "xjit-west-stadium-goal-main-north-front-post-right",
+          "baseCenterWorldXYZ": [
+            -404.06160062,
+            0.44,
+            119.10786141
+          ],
+          "topCenterWorldXYZ": [
+            -404.06160062,
+            2.94,
+            119.10786141
+          ],
+          "horizontalCenterWorldXZ": [
+            -404.06160062,
+            119.10786141
+          ],
+          "radiusM": 0.06,
+          "verticalExtentWorldY": [
+            0.44,
+            2.94
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        }
+      ],
+      "netPanels": [
+        {
+          "name": "left",
+          "verticesWorldXYZ": [
+            [
+              -396.91728917,
+              0.447,
+              120.95805564
+            ],
+            [
+              -396.91728917,
+              2.94,
+              120.95805564
+            ],
+            [
+              -396.71672611,
+              2.94,
+              120.18360453
+            ],
+            [
+              -396.37827595,
+              0.447,
+              118.87671829
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "back",
+          "verticesWorldXYZ": [
+            [
+              -396.71672611,
+              2.94,
+              120.18360453
+            ],
+            [
+              -403.80295373,
+              2.94,
+              118.34845254
+            ],
+            [
+              -403.46450356,
+              0.447,
+              117.0415663
+            ],
+            [
+              -396.37827595,
+              0.447,
+              118.87671829
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "verticesWorldXYZ": [
+            [
+              -404.00351679,
+              0.447,
+              119.12290364
+            ],
+            [
+              -403.46450356,
+              0.447,
+              117.0415663
+            ],
+            [
+              -403.80295373,
+              2.94,
+              118.34845254
+            ],
+            [
+              -404.00351679,
+              2.94,
+              119.12290364
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "netPanelCount": 3,
+      "conservativeUShape2D": {
+        "coordinateSystem": "glTF/THREE world XZ; Y ignored for horizontal sweep",
+        "mouthOpen": true,
+        "closePath": false,
+        "orderedCenterlineWorldXZ": [
+          [
+            -396.91728917,
+            120.95805564
+          ],
+          [
+            -396.54750103,
+            119.53016141
+          ],
+          [
+            -403.63372864,
+            117.69500942
+          ],
+          [
+            -404.00351679,
+            119.12290364
+          ]
+        ],
+        "segments": [
+          {
+            "role": "left",
+            "a": [
+              -396.91728917,
+              120.95805564
+            ],
+            "b": [
+              -396.54750103,
+              119.53016141
+            ],
+            "halfThicknessM": 0.08
+          },
+          {
+            "role": "back-sloped-projection",
+            "a": [
+              -396.54750103,
+              119.53016141
+            ],
+            "b": [
+              -403.63372864,
+              117.69500942
+            ],
+            "halfThicknessM": 0.7549999999999999
+          },
+          {
+            "role": "right",
+            "a": [
+              -403.63372864,
+              117.69500942
+            ],
+            "b": [
+              -404.00351679,
+              119.12290364
+            ],
+            "halfThicknessM": 0.08
+          }
+        ],
+        "sweptCircleRule": "For each segment block swept player-center distance below playerRadiusM + halfThicknessM. Do not join the last point to the first. Include the two front-post circles separately. Use continuous sweep or sufficient substeps to prevent tunnelling.",
+        "slopedBackDepthM": {
+          "roof": 0.8,
+          "floor": 2.15,
+          "center": 1.475,
+          "projectionHalfDepth": 0.6749999999999999
+        },
+        "playerHeightGuidance": "Default thick back wall conservatively blocks the complete roof-to-floor projection for ordinary upright walkers from either side. For height-aware precision, use the 3D back panel. A single thin line at floor depth lets the head pass through the slope; a thin line at roof depth lets an approaching player enter it from behind.",
+        "heightAwareBand": {
+          "floorWorldY": 0.447,
+          "roofWorldY": 2.94,
+          "formula": "nearDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerTopWorldY)/(roofWorldY-floorWorldY),0,1). farDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerBottomWorldY)/(roofWorldY-floorWorldY),0,1). Block the band [nearDepth,farDepth], expanded by playerRadius and cord/frame allowance. If vertical extents do not overlap, omit this back-panel collision."
+        }
+      },
+      "overheadFrame": {
+        "crossbarCenterlineWorldXYZ": [
+          [
+            -396.85920534,
+            2.94,
+            120.97309787
+          ],
+          [
+            -404.06160062,
+            2.94,
+            119.10786141
+          ]
+        ],
+        "radiusM": 0.06,
+        "undersideWorldY": 2.88,
+        "guidance": "Do not close mouth with a vertical wall. Crossbar only blocks players/jumps overlapping its height."
+      },
+      "optionalOverheadRoofPanel": {
+        "verticesWorldXYZ": [
+          [
+            -396.91728917,
+            2.94,
+            120.95805564
+          ],
+          [
+            -404.00351679,
+            2.94,
+            119.12290364
+          ],
+          [
+            -403.80295373,
+            2.94,
+            118.34845254
+          ],
+          [
+            -396.71672611,
+            2.94,
+            120.18360453
+          ]
+        ],
+        "guidance": "Only use for upward/jump collision. Ordinary walkers below roof should enter freely."
+      },
+      "cornerInterface": {
+        "frontPostCentersWorldXZ": [
+          [
+            -396.85920534,
+            120.97309787
+          ],
+          [
+            -404.06160062,
+            119.10786141
+          ]
+        ],
+        "frontNetCornersWorldXZ": [
+          [
+            -396.91728917,
+            120.95805564
+          ],
+          [
+            -404.00351679,
+            119.12290364
+          ]
+        ],
+        "rearGroundNetCornersWorldXZ": [
+          [
+            -396.37827595,
+            118.87671829
+          ],
+          [
+            -403.46450356,
+            117.0415663
+          ]
+        ],
+        "rearTopNetCornersWorldXZ": [
+          [
+            -396.71672611,
+            120.18360453
+          ],
+          [
+            -403.80295373,
+            118.34845254
+          ]
+        ],
+        "solidFrontPostRadiusM": 0.06,
+        "clearWidthM": 7.32,
+        "clearHeightM": 2.44,
+        "topDepthM": 0.8,
+        "groundDepthM": 2.15,
+        "frontOpen": true,
+        "sideLabels": "negative-width / positive-width; left/right when looking from net out toward pitch"
+      }
+    },
+    {
+      "goalId": "xjit-west-stadium-goal-main-south",
+      "kind": "main",
+      "coordinateSystem": "glTF/THREE world XYZ, meters, +Y up; source \u221214\u00b0 rotation already applied",
+      "frontMouthOpen": true,
+      "frontMouthCenterWorldXYZ": [
+        -426.78431961518606,
+        0.44,
+        221.68720217610542
+      ],
+      "facingIntoPitchWorldXYZ": [
+        0.2507038247441026,
+        0,
+        -0.9680638820221209
+      ],
+      "openingClearWidthM": 7.32,
+      "openingClearHeightM": 2.44,
+      "frontPosts": [
+        {
+          "id": "xjit-west-stadium-goal-main-south-front-post-left",
+          "baseCenterWorldXYZ": [
+            -430.38551726,
+            0.44,
+            220.75458395
+          ],
+          "topCenterWorldXYZ": [
+            -430.38551726,
+            2.94,
+            220.75458395
+          ],
+          "horizontalCenterWorldXZ": [
+            -430.38551726,
+            220.75458395
+          ],
+          "radiusM": 0.06,
+          "verticalExtentWorldY": [
+            0.44,
+            2.94
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        },
+        {
+          "id": "xjit-west-stadium-goal-main-south-front-post-right",
+          "baseCenterWorldXYZ": [
+            -423.18312197,
+            0.44,
+            222.6198204
+          ],
+          "topCenterWorldXYZ": [
+            -423.18312197,
+            2.94,
+            222.6198204
+          ],
+          "horizontalCenterWorldXZ": [
+            -423.18312197,
+            222.6198204
+          ],
+          "radiusM": 0.06,
+          "verticalExtentWorldY": [
+            0.44,
+            2.94
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        }
+      ],
+      "netPanels": [
+        {
+          "name": "left",
+          "verticesWorldXYZ": [
+            [
+              -430.32743342,
+              0.447,
+              220.76962618
+            ],
+            [
+              -430.32743342,
+              2.94,
+              220.76962618
+            ],
+            [
+              -430.52799648,
+              2.94,
+              221.54407728
+            ],
+            [
+              -430.86644665,
+              0.447,
+              222.85096352
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "back",
+          "verticesWorldXYZ": [
+            [
+              -430.52799648,
+              2.94,
+              221.54407728
+            ],
+            [
+              -423.44176887,
+              2.94,
+              223.37922928
+            ],
+            [
+              -423.78021903,
+              0.447,
+              224.68611552
+            ],
+            [
+              -430.86644665,
+              0.447,
+              222.85096352
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "verticesWorldXYZ": [
+            [
+              -423.24120581,
+              0.447,
+              222.60477817
+            ],
+            [
+              -423.78021903,
+              0.447,
+              224.68611552
+            ],
+            [
+              -423.44176887,
+              2.94,
+              223.37922928
+            ],
+            [
+              -423.24120581,
+              2.94,
+              222.60477817
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "netPanelCount": 3,
+      "conservativeUShape2D": {
+        "coordinateSystem": "glTF/THREE world XZ; Y ignored for horizontal sweep",
+        "mouthOpen": true,
+        "closePath": false,
+        "orderedCenterlineWorldXZ": [
+          [
+            -430.32743342,
+            220.76962618
+          ],
+          [
+            -430.69722157,
+            222.1975204
+          ],
+          [
+            -423.61099395,
+            224.0326724
+          ],
+          [
+            -423.24120581,
+            222.60477817
+          ]
+        ],
+        "segments": [
+          {
+            "role": "left",
+            "a": [
+              -430.32743342,
+              220.76962618
+            ],
+            "b": [
+              -430.69722157,
+              222.1975204
+            ],
+            "halfThicknessM": 0.08
+          },
+          {
+            "role": "back-sloped-projection",
+            "a": [
+              -430.69722157,
+              222.1975204
+            ],
+            "b": [
+              -423.61099395,
+              224.0326724
+            ],
+            "halfThicknessM": 0.7549999999999999
+          },
+          {
+            "role": "right",
+            "a": [
+              -423.61099395,
+              224.0326724
+            ],
+            "b": [
+              -423.24120581,
+              222.60477817
+            ],
+            "halfThicknessM": 0.08
+          }
+        ],
+        "sweptCircleRule": "For each segment block swept player-center distance below playerRadiusM + halfThicknessM. Do not join the last point to the first. Include the two front-post circles separately. Use continuous sweep or sufficient substeps to prevent tunnelling.",
+        "slopedBackDepthM": {
+          "roof": 0.8,
+          "floor": 2.15,
+          "center": 1.475,
+          "projectionHalfDepth": 0.6749999999999999
+        },
+        "playerHeightGuidance": "Default thick back wall conservatively blocks the complete roof-to-floor projection for ordinary upright walkers from either side. For height-aware precision, use the 3D back panel. A single thin line at floor depth lets the head pass through the slope; a thin line at roof depth lets an approaching player enter it from behind.",
+        "heightAwareBand": {
+          "floorWorldY": 0.447,
+          "roofWorldY": 2.94,
+          "formula": "nearDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerTopWorldY)/(roofWorldY-floorWorldY),0,1). farDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerBottomWorldY)/(roofWorldY-floorWorldY),0,1). Block the band [nearDepth,farDepth], expanded by playerRadius and cord/frame allowance. If vertical extents do not overlap, omit this back-panel collision."
+        }
+      },
+      "overheadFrame": {
+        "crossbarCenterlineWorldXYZ": [
+          [
+            -430.38551726,
+            2.94,
+            220.75458395
+          ],
+          [
+            -423.18312197,
+            2.94,
+            222.6198204
+          ]
+        ],
+        "radiusM": 0.06,
+        "undersideWorldY": 2.88,
+        "guidance": "Do not close mouth with a vertical wall. Crossbar only blocks players/jumps overlapping its height."
+      },
+      "optionalOverheadRoofPanel": {
+        "verticesWorldXYZ": [
+          [
+            -430.32743342,
+            2.94,
+            220.76962618
+          ],
+          [
+            -423.24120581,
+            2.94,
+            222.60477817
+          ],
+          [
+            -423.44176887,
+            2.94,
+            223.37922928
+          ],
+          [
+            -430.52799648,
+            2.94,
+            221.54407728
+          ]
+        ],
+        "guidance": "Only use for upward/jump collision. Ordinary walkers below roof should enter freely."
+      },
+      "cornerInterface": {
+        "frontPostCentersWorldXZ": [
+          [
+            -430.38551726,
+            220.75458395
+          ],
+          [
+            -423.18312197,
+            222.6198204
+          ]
+        ],
+        "frontNetCornersWorldXZ": [
+          [
+            -430.32743342,
+            220.76962618
+          ],
+          [
+            -423.24120581,
+            222.60477817
+          ]
+        ],
+        "rearGroundNetCornersWorldXZ": [
+          [
+            -430.86644665,
+            222.85096352
+          ],
+          [
+            -423.78021903,
+            224.68611552
+          ]
+        ],
+        "rearTopNetCornersWorldXZ": [
+          [
+            -430.52799648,
+            221.54407728
+          ],
+          [
+            -423.44176887,
+            223.37922928
+          ]
+        ],
+        "solidFrontPostRadiusM": 0.06,
+        "clearWidthM": 7.32,
+        "clearHeightM": 2.44,
+        "topDepthM": 0.8,
+        "groundDepthM": 2.15,
+        "frontOpen": true,
+        "sideLabels": "negative-width / positive-width; left/right when looking from net out toward pitch"
+      }
+    },
+    {
+      "goalId": "xjit-west-stadium-goal-small-north-west",
+      "kind": "small",
+      "coordinateSystem": "glTF/THREE world XYZ, meters, +Y up; source \u221214\u00b0 rotation already applied",
+      "frontMouthOpen": true,
+      "frontMouthCenterWorldXYZ": [
+        -439.1375582439634,
+        0.44,
+        135.86827488073257
+      ],
+      "facingIntoPitchWorldXYZ": [
+        0.9680077450220412,
+        0,
+        0.25092060104378755
+      ],
+      "openingClearWidthM": 5.0,
+      "openingClearHeightM": 2.0,
+      "frontPosts": [
+        {
+          "id": "xjit-west-stadium-goal-small-north-west-front-post-left",
+          "baseCenterWorldXYZ": [
+            -438.49896531,
+            0.44,
+            133.40469517
+          ],
+          "topCenterWorldXYZ": [
+            -438.49896531,
+            2.485,
+            133.40469517
+          ],
+          "horizontalCenterWorldXZ": [
+            -438.49896531,
+            133.40469517
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        },
+        {
+          "id": "xjit-west-stadium-goal-small-north-west-front-post-right",
+          "baseCenterWorldXYZ": [
+            -439.77615117,
+            0.44,
+            138.33185459
+          ],
+          "topCenterWorldXYZ": [
+            -439.77615117,
+            2.485,
+            138.33185459
+          ],
+          "horizontalCenterWorldXZ": [
+            -439.77615117,
+            138.33185459
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        }
+      ],
+      "netPanels": [
+        {
+          "name": "left",
+          "verticesWorldXYZ": [
+            [
+              -438.51025674,
+              0.447,
+              133.44825552
+            ],
+            [
+              -438.51025674,
+              2.485,
+              133.44825552
+            ],
+            [
+              -439.09106139,
+              2.485,
+              133.29770316
+            ],
+            [
+              -440.10746952,
+              0.447,
+              133.03423653
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "back",
+          "verticesWorldXYZ": [
+            [
+              -439.09106139,
+              2.485,
+              133.29770316
+            ],
+            [
+              -440.34566439,
+              2.485,
+              138.13774188
+            ],
+            [
+              -441.36207252,
+              0.447,
+              137.87427525
+            ],
+            [
+              -440.10746952,
+              0.447,
+              133.03423653
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "verticesWorldXYZ": [
+            [
+              -439.76485975,
+              0.447,
+              138.28829424
+            ],
+            [
+              -441.36207252,
+              0.447,
+              137.87427525
+            ],
+            [
+              -440.34566439,
+              2.485,
+              138.13774188
+            ],
+            [
+              -439.76485975,
+              2.485,
+              138.28829424
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "netPanelCount": 3,
+      "conservativeUShape2D": {
+        "coordinateSystem": "glTF/THREE world XZ; Y ignored for horizontal sweep",
+        "mouthOpen": true,
+        "closePath": false,
+        "orderedCenterlineWorldXZ": [
+          [
+            -438.51025674,
+            133.44825552
+          ],
+          [
+            -439.59926545,
+            133.16596984
+          ],
+          [
+            -440.85386846,
+            138.00600857
+          ],
+          [
+            -439.76485975,
+            138.28829424
+          ]
+        ],
+        "segments": [
+          {
+            "role": "left",
+            "a": [
+              -438.51025674,
+              133.44825552
+            ],
+            "b": [
+              -439.59926545,
+              133.16596984
+            ],
+            "halfThicknessM": 0.08
+          },
+          {
+            "role": "back-sloped-projection",
+            "a": [
+              -439.59926545,
+              133.16596984
+            ],
+            "b": [
+              -440.85386846,
+              138.00600857
+            ],
+            "halfThicknessM": 0.6049999999999999
+          },
+          {
+            "role": "right",
+            "a": [
+              -440.85386846,
+              138.00600857
+            ],
+            "b": [
+              -439.76485975,
+              138.28829424
+            ],
+            "halfThicknessM": 0.08
+          }
+        ],
+        "sweptCircleRule": "For each segment block swept player-center distance below playerRadiusM + halfThicknessM. Do not join the last point to the first. Include the two front-post circles separately. Use continuous sweep or sufficient substeps to prevent tunnelling.",
+        "slopedBackDepthM": {
+          "roof": 0.6,
+          "floor": 1.65,
+          "center": 1.125,
+          "projectionHalfDepth": 0.5249999999999999
+        },
+        "playerHeightGuidance": "Default thick back wall conservatively blocks the complete roof-to-floor projection for ordinary upright walkers from either side. For height-aware precision, use the 3D back panel. A single thin line at floor depth lets the head pass through the slope; a thin line at roof depth lets an approaching player enter it from behind.",
+        "heightAwareBand": {
+          "floorWorldY": 0.447,
+          "roofWorldY": 2.485,
+          "formula": "nearDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerTopWorldY)/(roofWorldY-floorWorldY),0,1). farDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerBottomWorldY)/(roofWorldY-floorWorldY),0,1). Block the band [nearDepth,farDepth], expanded by playerRadius and cord/frame allowance. If vertical extents do not overlap, omit this back-panel collision."
+        }
+      },
+      "overheadFrame": {
+        "crossbarCenterlineWorldXYZ": [
+          [
+            -438.49896531,
+            2.485,
+            133.40469517
+          ],
+          [
+            -439.77615117,
+            2.485,
+            138.33185459
+          ]
+        ],
+        "radiusM": 0.045,
+        "undersideWorldY": 2.44,
+        "guidance": "Do not close mouth with a vertical wall. Crossbar only blocks players/jumps overlapping its height."
+      },
+      "optionalOverheadRoofPanel": {
+        "verticesWorldXYZ": [
+          [
+            -438.51025674,
+            2.485,
+            133.44825552
+          ],
+          [
+            -439.76485975,
+            2.485,
+            138.28829424
+          ],
+          [
+            -440.34566439,
+            2.485,
+            138.13774188
+          ],
+          [
+            -439.09106139,
+            2.485,
+            133.29770316
+          ]
+        ],
+        "guidance": "Only use for upward/jump collision. Ordinary walkers below roof should enter freely."
+      },
+      "cornerInterface": {
+        "frontPostCentersWorldXZ": [
+          [
+            -438.49896531,
+            133.40469517
+          ],
+          [
+            -439.77615117,
+            138.33185459
+          ]
+        ],
+        "frontNetCornersWorldXZ": [
+          [
+            -438.51025674,
+            133.44825552
+          ],
+          [
+            -439.76485975,
+            138.28829424
+          ]
+        ],
+        "rearGroundNetCornersWorldXZ": [
+          [
+            -440.10746952,
+            133.03423653
+          ],
+          [
+            -441.36207252,
+            137.87427525
+          ]
+        ],
+        "rearTopNetCornersWorldXZ": [
+          [
+            -439.09106139,
+            133.29770316
+          ],
+          [
+            -440.34566439,
+            138.13774188
+          ]
+        ],
+        "solidFrontPostRadiusM": 0.045,
+        "clearWidthM": 5.0,
+        "clearHeightM": 2.0,
+        "topDepthM": 0.6,
+        "groundDepthM": 1.65,
+        "frontOpen": true,
+        "sideLabels": "negative-width / positive-width; left/right when looking from net out toward pitch"
+      }
+    },
+    {
+      "goalId": "xjit-west-stadium-goal-small-north-east",
+      "kind": "small",
+      "coordinateSystem": "glTF/THREE world XYZ, meters, +Y up; source \u221214\u00b0 rotation already applied",
+      "frontMouthOpen": true,
+      "frontMouthCenterWorldXYZ": [
+        -374.3316630943535,
+        0.44,
+        152.66684165584658
+      ],
+      "facingIntoPitchWorldXYZ": [
+        -0.9680077450220412,
+        0,
+        -0.25092060104378755
+      ],
+      "openingClearWidthM": 5.0,
+      "openingClearHeightM": 2.0,
+      "frontPosts": [
+        {
+          "id": "xjit-west-stadium-goal-small-north-east-front-post-left",
+          "baseCenterWorldXYZ": [
+            -374.97025602,
+            0.44,
+            155.13042137
+          ],
+          "topCenterWorldXYZ": [
+            -374.97025602,
+            2.485,
+            155.13042137
+          ],
+          "horizontalCenterWorldXZ": [
+            -374.97025602,
+            155.13042137
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        },
+        {
+          "id": "xjit-west-stadium-goal-small-north-east-front-post-right",
+          "baseCenterWorldXYZ": [
+            -373.69307017,
+            0.44,
+            150.20326195
+          ],
+          "topCenterWorldXYZ": [
+            -373.69307017,
+            2.485,
+            150.20326195
+          ],
+          "horizontalCenterWorldXZ": [
+            -373.69307017,
+            150.20326195
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        }
+      ],
+      "netPanels": [
+        {
+          "name": "left",
+          "verticesWorldXYZ": [
+            [
+              -374.9589646,
+              0.447,
+              155.08686102
+            ],
+            [
+              -374.9589646,
+              2.485,
+              155.08686102
+            ],
+            [
+              -374.37815995,
+              2.485,
+              155.23741338
+            ],
+            [
+              -373.36175182,
+              0.447,
+              155.50088001
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "back",
+          "verticesWorldXYZ": [
+            [
+              -374.37815995,
+              2.485,
+              155.23741338
+            ],
+            [
+              -373.12355695,
+              2.485,
+              150.39737465
+            ],
+            [
+              -372.10714881,
+              0.447,
+              150.66084128
+            ],
+            [
+              -373.36175182,
+              0.447,
+              155.50088001
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "verticesWorldXYZ": [
+            [
+              -373.70436159,
+              0.447,
+              150.24682229
+            ],
+            [
+              -372.10714881,
+              0.447,
+              150.66084128
+            ],
+            [
+              -373.12355695,
+              2.485,
+              150.39737465
+            ],
+            [
+              -373.70436159,
+              2.485,
+              150.24682229
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "netPanelCount": 3,
+      "conservativeUShape2D": {
+        "coordinateSystem": "glTF/THREE world XZ; Y ignored for horizontal sweep",
+        "mouthOpen": true,
+        "closePath": false,
+        "orderedCenterlineWorldXZ": [
+          [
+            -374.9589646,
+            155.08686102
+          ],
+          [
+            -373.86995588,
+            155.36914669
+          ],
+          [
+            -372.61535288,
+            150.52910797
+          ],
+          [
+            -373.70436159,
+            150.24682229
+          ]
+        ],
+        "segments": [
+          {
+            "role": "left",
+            "a": [
+              -374.9589646,
+              155.08686102
+            ],
+            "b": [
+              -373.86995588,
+              155.36914669
+            ],
+            "halfThicknessM": 0.08
+          },
+          {
+            "role": "back-sloped-projection",
+            "a": [
+              -373.86995588,
+              155.36914669
+            ],
+            "b": [
+              -372.61535288,
+              150.52910797
+            ],
+            "halfThicknessM": 0.6049999999999999
+          },
+          {
+            "role": "right",
+            "a": [
+              -372.61535288,
+              150.52910797
+            ],
+            "b": [
+              -373.70436159,
+              150.24682229
+            ],
+            "halfThicknessM": 0.08
+          }
+        ],
+        "sweptCircleRule": "For each segment block swept player-center distance below playerRadiusM + halfThicknessM. Do not join the last point to the first. Include the two front-post circles separately. Use continuous sweep or sufficient substeps to prevent tunnelling.",
+        "slopedBackDepthM": {
+          "roof": 0.6,
+          "floor": 1.65,
+          "center": 1.125,
+          "projectionHalfDepth": 0.5249999999999999
+        },
+        "playerHeightGuidance": "Default thick back wall conservatively blocks the complete roof-to-floor projection for ordinary upright walkers from either side. For height-aware precision, use the 3D back panel. A single thin line at floor depth lets the head pass through the slope; a thin line at roof depth lets an approaching player enter it from behind.",
+        "heightAwareBand": {
+          "floorWorldY": 0.447,
+          "roofWorldY": 2.485,
+          "formula": "nearDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerTopWorldY)/(roofWorldY-floorWorldY),0,1). farDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerBottomWorldY)/(roofWorldY-floorWorldY),0,1). Block the band [nearDepth,farDepth], expanded by playerRadius and cord/frame allowance. If vertical extents do not overlap, omit this back-panel collision."
+        }
+      },
+      "overheadFrame": {
+        "crossbarCenterlineWorldXYZ": [
+          [
+            -374.97025602,
+            2.485,
+            155.13042137
+          ],
+          [
+            -373.69307017,
+            2.485,
+            150.20326195
+          ]
+        ],
+        "radiusM": 0.045,
+        "undersideWorldY": 2.44,
+        "guidance": "Do not close mouth with a vertical wall. Crossbar only blocks players/jumps overlapping its height."
+      },
+      "optionalOverheadRoofPanel": {
+        "verticesWorldXYZ": [
+          [
+            -374.9589646,
+            2.485,
+            155.08686102
+          ],
+          [
+            -373.70436159,
+            2.485,
+            150.24682229
+          ],
+          [
+            -373.12355695,
+            2.485,
+            150.39737465
+          ],
+          [
+            -374.37815995,
+            2.485,
+            155.23741338
+          ]
+        ],
+        "guidance": "Only use for upward/jump collision. Ordinary walkers below roof should enter freely."
+      },
+      "cornerInterface": {
+        "frontPostCentersWorldXZ": [
+          [
+            -374.97025602,
+            155.13042137
+          ],
+          [
+            -373.69307017,
+            150.20326195
+          ]
+        ],
+        "frontNetCornersWorldXZ": [
+          [
+            -374.9589646,
+            155.08686102
+          ],
+          [
+            -373.70436159,
+            150.24682229
+          ]
+        ],
+        "rearGroundNetCornersWorldXZ": [
+          [
+            -373.36175182,
+            155.50088001
+          ],
+          [
+            -372.10714881,
+            150.66084128
+          ]
+        ],
+        "rearTopNetCornersWorldXZ": [
+          [
+            -374.37815995,
+            155.23741338
+          ],
+          [
+            -373.12355695,
+            150.39737465
+          ]
+        ],
+        "solidFrontPostRadiusM": 0.045,
+        "clearWidthM": 5.0,
+        "clearHeightM": 2.0,
+        "topDepthM": 0.6,
+        "groundDepthM": 1.65,
+        "frontOpen": true,
+        "sideLabels": "negative-width / positive-width; left/right when looking from net out toward pitch"
+      }
+    },
+    {
+      "goalId": "xjit-west-stadium-goal-small-south-west",
+      "kind": "small",
+      "coordinateSystem": "glTF/THREE world XYZ, meters, +Y up; source \u221214\u00b0 rotation already applied",
+      "frontMouthOpen": true,
+      "frontMouthCenterWorldXYZ": [
+        -452.9199816547665,
+        0.44,
+        189.08746809836285
+      ],
+      "facingIntoPitchWorldXYZ": [
+        0.9680077450220412,
+        0,
+        0.25092060104378755
+      ],
+      "openingClearWidthM": 5.0,
+      "openingClearHeightM": 2.0,
+      "frontPosts": [
+        {
+          "id": "xjit-west-stadium-goal-small-south-west-front-post-left",
+          "baseCenterWorldXYZ": [
+            -452.28138873,
+            0.44,
+            186.62388839
+          ],
+          "topCenterWorldXYZ": [
+            -452.28138873,
+            2.485,
+            186.62388839
+          ],
+          "horizontalCenterWorldXZ": [
+            -452.28138873,
+            186.62388839
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        },
+        {
+          "id": "xjit-west-stadium-goal-small-south-west-front-post-right",
+          "baseCenterWorldXYZ": [
+            -453.55857458,
+            0.44,
+            191.55104781
+          ],
+          "topCenterWorldXYZ": [
+            -453.55857458,
+            2.485,
+            191.55104781
+          ],
+          "horizontalCenterWorldXZ": [
+            -453.55857458,
+            191.55104781
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        }
+      ],
+      "netPanels": [
+        {
+          "name": "left",
+          "verticesWorldXYZ": [
+            [
+              -452.29268015,
+              0.447,
+              186.66744874
+            ],
+            [
+              -452.29268015,
+              2.485,
+              186.66744874
+            ],
+            [
+              -452.8734848,
+              2.485,
+              186.51689638
+            ],
+            [
+              -453.88989293,
+              0.447,
+              186.25342975
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "back",
+          "verticesWorldXYZ": [
+            [
+              -452.8734848,
+              2.485,
+              186.51689638
+            ],
+            [
+              -454.1280878,
+              2.485,
+              191.3569351
+            ],
+            [
+              -455.14449594,
+              0.447,
+              191.09346847
+            ],
+            [
+              -453.88989293,
+              0.447,
+              186.25342975
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "verticesWorldXYZ": [
+            [
+              -453.54728316,
+              0.447,
+              191.50748746
+            ],
+            [
+              -455.14449594,
+              0.447,
+              191.09346847
+            ],
+            [
+              -454.1280878,
+              2.485,
+              191.3569351
+            ],
+            [
+              -453.54728316,
+              2.485,
+              191.50748746
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "netPanelCount": 3,
+      "conservativeUShape2D": {
+        "coordinateSystem": "glTF/THREE world XZ; Y ignored for horizontal sweep",
+        "mouthOpen": true,
+        "closePath": false,
+        "orderedCenterlineWorldXZ": [
+          [
+            -452.29268015,
+            186.66744874
+          ],
+          [
+            -453.38168887,
+            186.38516306
+          ],
+          [
+            -454.63629187,
+            191.22520178
+          ],
+          [
+            -453.54728316,
+            191.50748746
+          ]
+        ],
+        "segments": [
+          {
+            "role": "left",
+            "a": [
+              -452.29268015,
+              186.66744874
+            ],
+            "b": [
+              -453.38168887,
+              186.38516306
+            ],
+            "halfThicknessM": 0.08
+          },
+          {
+            "role": "back-sloped-projection",
+            "a": [
+              -453.38168887,
+              186.38516306
+            ],
+            "b": [
+              -454.63629187,
+              191.22520178
+            ],
+            "halfThicknessM": 0.6049999999999999
+          },
+          {
+            "role": "right",
+            "a": [
+              -454.63629187,
+              191.22520178
+            ],
+            "b": [
+              -453.54728316,
+              191.50748746
+            ],
+            "halfThicknessM": 0.08
+          }
+        ],
+        "sweptCircleRule": "For each segment block swept player-center distance below playerRadiusM + halfThicknessM. Do not join the last point to the first. Include the two front-post circles separately. Use continuous sweep or sufficient substeps to prevent tunnelling.",
+        "slopedBackDepthM": {
+          "roof": 0.6,
+          "floor": 1.65,
+          "center": 1.125,
+          "projectionHalfDepth": 0.5249999999999999
+        },
+        "playerHeightGuidance": "Default thick back wall conservatively blocks the complete roof-to-floor projection for ordinary upright walkers from either side. For height-aware precision, use the 3D back panel. A single thin line at floor depth lets the head pass through the slope; a thin line at roof depth lets an approaching player enter it from behind.",
+        "heightAwareBand": {
+          "floorWorldY": 0.447,
+          "roofWorldY": 2.485,
+          "formula": "nearDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerTopWorldY)/(roofWorldY-floorWorldY),0,1). farDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerBottomWorldY)/(roofWorldY-floorWorldY),0,1). Block the band [nearDepth,farDepth], expanded by playerRadius and cord/frame allowance. If vertical extents do not overlap, omit this back-panel collision."
+        }
+      },
+      "overheadFrame": {
+        "crossbarCenterlineWorldXYZ": [
+          [
+            -452.28138873,
+            2.485,
+            186.62388839
+          ],
+          [
+            -453.55857458,
+            2.485,
+            191.55104781
+          ]
+        ],
+        "radiusM": 0.045,
+        "undersideWorldY": 2.44,
+        "guidance": "Do not close mouth with a vertical wall. Crossbar only blocks players/jumps overlapping its height."
+      },
+      "optionalOverheadRoofPanel": {
+        "verticesWorldXYZ": [
+          [
+            -452.29268015,
+            2.485,
+            186.66744874
+          ],
+          [
+            -453.54728316,
+            2.485,
+            191.50748746
+          ],
+          [
+            -454.1280878,
+            2.485,
+            191.3569351
+          ],
+          [
+            -452.8734848,
+            2.485,
+            186.51689638
+          ]
+        ],
+        "guidance": "Only use for upward/jump collision. Ordinary walkers below roof should enter freely."
+      },
+      "cornerInterface": {
+        "frontPostCentersWorldXZ": [
+          [
+            -452.28138873,
+            186.62388839
+          ],
+          [
+            -453.55857458,
+            191.55104781
+          ]
+        ],
+        "frontNetCornersWorldXZ": [
+          [
+            -452.29268015,
+            186.66744874
+          ],
+          [
+            -453.54728316,
+            191.50748746
+          ]
+        ],
+        "rearGroundNetCornersWorldXZ": [
+          [
+            -453.88989293,
+            186.25342975
+          ],
+          [
+            -455.14449594,
+            191.09346847
+          ]
+        ],
+        "rearTopNetCornersWorldXZ": [
+          [
+            -452.8734848,
+            186.51689638
+          ],
+          [
+            -454.1280878,
+            191.3569351
+          ]
+        ],
+        "solidFrontPostRadiusM": 0.045,
+        "clearWidthM": 5.0,
+        "clearHeightM": 2.0,
+        "topDepthM": 0.6,
+        "groundDepthM": 1.65,
+        "frontOpen": true,
+        "sideLabels": "negative-width / positive-width; left/right when looking from net out toward pitch"
+      }
+    },
+    {
+      "goalId": "xjit-west-stadium-goal-small-south-east",
+      "kind": "small",
+      "coordinateSystem": "glTF/THREE world XYZ, meters, +Y up; source \u221214\u00b0 rotation already applied",
+      "frontMouthOpen": true,
+      "frontMouthCenterWorldXYZ": [
+        -388.11404951121057,
+        0.44,
+        205.8860126452716
+      ],
+      "facingIntoPitchWorldXYZ": [
+        -0.9680077450220412,
+        0,
+        -0.25092060104378755
+      ],
+      "openingClearWidthM": 5.0,
+      "openingClearHeightM": 2.0,
+      "frontPosts": [
+        {
+          "id": "xjit-west-stadium-goal-small-south-east-front-post-left",
+          "baseCenterWorldXYZ": [
+            -388.75264244,
+            0.44,
+            208.34959236
+          ],
+          "topCenterWorldXYZ": [
+            -388.75264244,
+            2.485,
+            208.34959236
+          ],
+          "horizontalCenterWorldXZ": [
+            -388.75264244,
+            208.34959236
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        },
+        {
+          "id": "xjit-west-stadium-goal-small-south-east-front-post-right",
+          "baseCenterWorldXYZ": [
+            -387.47545658,
+            0.44,
+            203.42243293
+          ],
+          "topCenterWorldXYZ": [
+            -387.47545658,
+            2.485,
+            203.42243293
+          ],
+          "horizontalCenterWorldXZ": [
+            -387.47545658,
+            203.42243293
+          ],
+          "radiusM": 0.045,
+          "verticalExtentWorldY": [
+            0.44,
+            2.485
+          ],
+          "collision": "vertical cylinder or capsule; expand by player radius"
+        }
+      ],
+      "netPanels": [
+        {
+          "name": "left",
+          "verticesWorldXYZ": [
+            [
+              -388.74135101,
+              0.447,
+              208.30603201
+            ],
+            [
+              -388.74135101,
+              2.485,
+              208.30603201
+            ],
+            [
+              -388.16054637,
+              2.485,
+              208.45658437
+            ],
+            [
+              -387.14413823,
+              0.447,
+              208.720051
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "back",
+          "verticesWorldXYZ": [
+            [
+              -388.16054637,
+              2.485,
+              208.45658437
+            ],
+            [
+              -386.90594336,
+              2.485,
+              203.61654564
+            ],
+            [
+              -385.88953523,
+              0.447,
+              203.88001227
+            ],
+            [
+              -387.14413823,
+              0.447,
+              208.720051
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "verticesWorldXYZ": [
+            [
+              -387.48674801,
+              0.447,
+              203.46599328
+            ],
+            [
+              -385.88953523,
+              0.447,
+              203.88001227
+            ],
+            [
+              -386.90594336,
+              2.485,
+              203.61654564
+            ],
+            [
+              -387.48674801,
+              2.485,
+              203.46599328
+            ]
+          ],
+          "twoSided": true,
+          "thicknessM": 0.014,
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        }
+      ],
+      "netPanelCount": 3,
+      "conservativeUShape2D": {
+        "coordinateSystem": "glTF/THREE world XZ; Y ignored for horizontal sweep",
+        "mouthOpen": true,
+        "closePath": false,
+        "orderedCenterlineWorldXZ": [
+          [
+            -388.74135101,
+            208.30603201
+          ],
+          [
+            -387.6523423,
+            208.58831768
+          ],
+          [
+            -386.3977393,
+            203.74827896
+          ],
+          [
+            -387.48674801,
+            203.46599328
+          ]
+        ],
+        "segments": [
+          {
+            "role": "left",
+            "a": [
+              -388.74135101,
+              208.30603201
+            ],
+            "b": [
+              -387.6523423,
+              208.58831768
+            ],
+            "halfThicknessM": 0.08
+          },
+          {
+            "role": "back-sloped-projection",
+            "a": [
+              -387.6523423,
+              208.58831768
+            ],
+            "b": [
+              -386.3977393,
+              203.74827896
+            ],
+            "halfThicknessM": 0.6049999999999999
+          },
+          {
+            "role": "right",
+            "a": [
+              -386.3977393,
+              203.74827896
+            ],
+            "b": [
+              -387.48674801,
+              203.46599328
+            ],
+            "halfThicknessM": 0.08
+          }
+        ],
+        "sweptCircleRule": "For each segment block swept player-center distance below playerRadiusM + halfThicknessM. Do not join the last point to the first. Include the two front-post circles separately. Use continuous sweep or sufficient substeps to prevent tunnelling.",
+        "slopedBackDepthM": {
+          "roof": 0.6,
+          "floor": 1.65,
+          "center": 1.125,
+          "projectionHalfDepth": 0.5249999999999999
+        },
+        "playerHeightGuidance": "Default thick back wall conservatively blocks the complete roof-to-floor projection for ordinary upright walkers from either side. For height-aware precision, use the 3D back panel. A single thin line at floor depth lets the head pass through the slope; a thin line at roof depth lets an approaching player enter it from behind.",
+        "heightAwareBand": {
+          "floorWorldY": 0.447,
+          "roofWorldY": 2.485,
+          "formula": "nearDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerTopWorldY)/(roofWorldY-floorWorldY),0,1). farDepth = topDepth + (floorDepth-topDepth)*clamp((roofWorldY-playerBottomWorldY)/(roofWorldY-floorWorldY),0,1). Block the band [nearDepth,farDepth], expanded by playerRadius and cord/frame allowance. If vertical extents do not overlap, omit this back-panel collision."
+        }
+      },
+      "overheadFrame": {
+        "crossbarCenterlineWorldXYZ": [
+          [
+            -388.75264244,
+            2.485,
+            208.34959236
+          ],
+          [
+            -387.47545658,
+            2.485,
+            203.42243293
+          ]
+        ],
+        "radiusM": 0.045,
+        "undersideWorldY": 2.44,
+        "guidance": "Do not close mouth with a vertical wall. Crossbar only blocks players/jumps overlapping its height."
+      },
+      "optionalOverheadRoofPanel": {
+        "verticesWorldXYZ": [
+          [
+            -388.74135101,
+            2.485,
+            208.30603201
+          ],
+          [
+            -387.48674801,
+            2.485,
+            203.46599328
+          ],
+          [
+            -386.90594336,
+            2.485,
+            203.61654564
+          ],
+          [
+            -388.16054637,
+            2.485,
+            208.45658437
+          ]
+        ],
+        "guidance": "Only use for upward/jump collision. Ordinary walkers below roof should enter freely."
+      },
+      "cornerInterface": {
+        "frontPostCentersWorldXZ": [
+          [
+            -388.75264244,
+            208.34959236
+          ],
+          [
+            -387.47545658,
+            203.42243293
+          ]
+        ],
+        "frontNetCornersWorldXZ": [
+          [
+            -388.74135101,
+            208.30603201
+          ],
+          [
+            -387.48674801,
+            203.46599328
+          ]
+        ],
+        "rearGroundNetCornersWorldXZ": [
+          [
+            -387.14413823,
+            208.720051
+          ],
+          [
+            -385.88953523,
+            203.88001227
+          ]
+        ],
+        "rearTopNetCornersWorldXZ": [
+          [
+            -388.16054637,
+            208.45658437
+          ],
+          [
+            -386.90594336,
+            203.61654564
+          ]
+        ],
+        "solidFrontPostRadiusM": 0.045,
+        "clearWidthM": 5.0,
+        "clearHeightM": 2.0,
+        "topDepthM": 0.6,
+        "groundDepthM": 1.65,
+        "frontOpen": true,
+        "sideLabels": "negative-width / positive-width; left/right when looking from net out toward pitch"
+      }
+    }
+  ],
+  "standaloneGoalGeometrySHA256": "32432dc4b530f4fff59190c16292bb3cfd2ffbebf2806ef74d6ce1034271829c"
+}

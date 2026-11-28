@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "revision": "ground43-separate-parcels-open-paths",
+  "coordinates": "glTF Y-up metres; polygon pairs world X,Z",
+  "obstacles": [
+    {
+      "id": "ground43-restricted-50E",
+      "category": "restricted-landscape-enclosure",
+      "polygons": [
+        [
+          [
+            [
+              82.96385033307972,
+              -103.72170357289716
+            ],
+            [
+              50.97442659508119,
+              22.056140921926648
+            ],
+            [
+              -23.31803426630264,
+              3.1750992012371793
+            ],
+            [
+              8.671385962496625,
+              -122.60273148918209
+            ],
+            [
+              43.716579038089314,
+              -113.69618525318542
+            ],
+            [
+              43.08617978303314,
+              -111.2157123719363
+            ],
+            [
+              41.20114257953109,
+              -111.69478475219559
+            ],
+            [
+              39.14058767662581,
+              -103.58698557954816
+            ],
+            [
+              47.27230272480701,
+              -101.52035258095646
+            ],
+            [
+              49.31739304497914,
+              -109.56730225840946
+            ],
+            [
+              47.52608958001031,
+              -110.02255269900894
+            ],
+            [
+              48.1719536278421,
+              -112.56387590471236
+            ],
+            [
+              82.96385033307972,
+              -103.72170357289716
+            ]
+          ]
+        ]
+      ],
+      "bounds": [
+        -23.31803426630264,
+        -122.60273148918209,
+        82.96385033307972,
+        22.056140921926648
+      ],
+      "height": 1.1,
+      "closed": true,
+      "access": "planting or pool prohibited; adjacent source roads remain open",
+      "sourceHandle": "50E",
+      "sourceFeatureId": "50E"
+    },
+    {
+      "id": "ground43-restricted-35FB",
+      "category": "restricted-landscape-enclosure",
+      "polygons": [
+        [
+          [
+            [
+              -38.29530632838204,
+              62.356373199297835
+            ],
+            [
+              -25.34869591951157,
+              11.0215594880801
+            ],
+            [
+              49.0107805689473,
+              29.928219950643218
+            ],
+            [
+              36.06417015979399,
+              81.26303366464079
+            ],
+            [
+              -38.29530632838204,
+              62.356373199297835
+            ]
+          ]
+        ]
+      ],
+      "bounds": [
+        -38.29530632838204,
+        11.0215594880801,
+        49.0107805689473,
+        81.26303366464079
+      ],
+      "height": 1.1,
+      "closed": true,
+      "access": "planting or pool prohibited; adjacent source roads remain open",
+      "sourceHandle": "35FB",
+      "sourceFeatureId": "lotus-basin-35FB"
+    },
+    {
+      "id": "ground43-restricted-35FE",
+      "category": "restricted-landscape-enclosure",
+      "polygons": [
+        [
+          [
+            [
+              -56.12441115696849,
+              132.48080208578196
+            ],
+            [
+              -40.28900453843944,
+              70.17219942063234
+            ],
+            [
+              34.07047245727457,
+              89.07886001218546
+            ],
+            [
+              18.235065838335643,
+              151.38746268011687
+            ],
+            [
+              -56.12441115696849,
+              132.48080208578196
+            ]
+          ]
+        ]
+      ],
+      "bounds": [
+        -56.12441115696849,
+        70.17219942063234,
+        34.07047245727457,
+        151.38746268011687
+      ],
+      "height": 1.1,
+      "closed": true,
+      "access": "planting or pool prohibited; adjacent source roads remain open",
+      "sourceHandle": "35FE",
+      "sourceFeatureId": "lotus-basin-35FE"
+    },
+    {
+      "id": "ground43-restricted-3611",
+      "category": "restricted-landscape-enclosure",
+      "polygons": [
+        [
+          [
+            [
+              -72.87211986353887,
+              198.3861450446937
+            ],
+            [
+              -58.16221369064536,
+              140.50612206612666
+            ],
+            [
+              16.197263304641197,
+              159.41278265767966
+            ],
+            [
+              1.487357131764277,
+              217.292805637168
+            ],
+            [
+              -72.87211986353887,
+              198.3861450446937
+            ]
+          ]
+        ]
+      ],
+      "bounds": [
+        -72.87211986353887,
+        140.50612206612666,
+        16.197263304641197,
+        217.292805637168
+      ],
+      "height": 1.1,
+      "closed": true,
+      "access": "planting or pool prohibited; adjacent source roads remain open",
+      "sourceHandle": "3611",
+      "sourceFeatureId": "lotus-basin-3611"
+    }
+  ],
+  "safeRoadPolygons": [
+    {
+      "id": "xjit-axis-north-west",
+      "sourceFeatureId": "xjit-axis-north-west",
+      "polygons": [
+        [
+          [
+            [
+              -81.09040274814491,
+              196.44194614495845
+            ],
+            [
+              -73.04228675418938,
+              198.48733287852485
+            ],
+            [
+              -58.263412501040676,
+              140.33593671626517
+            ],
+            [
+              -56.29457804761773,
+              132.58198991961007
+            ],
+            [
+              -40.390203348835286,
+              70.00201407077095
+            ],
+            [
+              -38.46522541902229,
+              62.457624038822864
+            ],
+            [
+              -25.450143037217877,
+              10.851311003535297
+            ],
+            [
+              -23.48822885352827,
+              3.2762956640036514
+            ],
+            [
+              8.57020735698655,
+              -122.77289600767331
+            ],
+            [
+              0.5541400248157586,
+              -124.81013774088258
+            ],
+            [
+              -81.09040274814491,
+              196.44194614495845
+            ]
+          ]
+        ]
+      ],
+      "heightEstimateM": 0.17,
+      "source": "fire-plan-background-2026",
+      "geometryType": "MultiPolygon",
+      "geometrySite": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -31.15806324184814,
+              -210.22432475356436
+            ],
+            [
+              -22.854186852520797,
+              -210.26193928246175
+            ],
+            [
+              -22.582404316861357,
+              -150.26255483508794
+            ],
+            [
+              -22.547902168385917,
+              -142.26262923342802
+            ],
+            [
+              -22.25542175299779,
+              -77.69392964138751
+            ],
+            [
+              -22.212777032196755,
+              -69.90794592626116
+            ],
+            [
+              -22.068995294408523,
+              -16.685927538068427
+            ],
+            [
+              -21.997920416790294,
+              -8.861292529323691
+            ],
+            [
+              -21.385816158654052,
+              121.19933710825717
+            ],
+            [
+              -29.656625414492737,
+              121.2368018511279
+            ],
+            [
+              -31.15806324184814,
+              -210.22432475356436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "xjit-axis-north-east",
+      "sourceFeatureId": "xjit-axis-north-east",
+      "polygons": [
+        [
+          [
+            [
+              1.5885559421597648,
+              217.46299098703113
+            ],
+            [
+              16.36743019529156,
+              159.31159482384675
+            ],
+            [
+              18.336264648730825,
+              151.55764802998334
+            ],
+            [
+              34.24063934792446,
+              88.97767217835228
+            ],
+            [
+              36.16561727750009,
+              81.43328214919076
+            ],
+            [
+              49.180699659587745,
+              29.82696911111306
+            ],
+            [
+              51.075605194183424,
+              22.226305465619838
+            ],
+            [
+              83.13404492671724,
+              -103.82290006088152
+            ],
+            [
+              91.10560476313745,
+              -101.79696967574723
+            ],
+            [
+              9.459001034325553,
+              219.46322358691586
+            ],
+            [
+              1.5885559421597648,
+              217.46299098703113
+            ]
+          ]
+        ]
+      ],
+      "heightEstimateM": 0.17,
+      "source": "fire-plan-background-2026",
+      "geometryType": "MultiPolygon",
+      "geometrySite": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              54.15042804398399,
+              -210.61910431311844
+            ],
+            [
+              54.42221057940333,
+              -150.6197198648515
+            ],
+            [
+              54.45671272856998,
+              -142.61979426589642
+            ],
+            [
+              54.74919314368162,
+              -78.0510946710474
+            ],
+            [
+              54.79183786492649,
+              -70.26511095868227
+            ],
+            [
+              54.935619602314546,
+              -17.043092567713757
+            ],
+            [
+              54.935471387296275,
+              -9.20978197671866
+            ],
+            [
+              55.5475757110471,
+              120.8508619561926
+            ],
+            [
+              63.772463071203674,
+              120.81360522827708
+            ],
+            [
+              62.27098734300671,
+              -210.65588846043465
+            ],
+            [
+              54.15042804398399,
+              -210.61910431311844
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "xjit-internal-crosspath-grass-northpool",
+      "sourceFeatureId": "source-gap-grass-northpool",
+      "polygons": [
+        [
+          [
+            [
+              -23.48822885352827,
+              3.2762956640036514
+            ],
+            [
+              51.075605194183424,
+              22.226305465619838
+            ],
+            [
+              49.180699659587745,
+              29.82696911111306
+            ],
+            [
+              -25.450143037217877,
+              10.851311003535297
+            ],
+            [
+              -23.48822885352827,
+              3.2762956640036514
+            ]
+          ]
+        ]
+      ],
+      "heightEstimateM": 0.17,
+      "source": "Existing clear transverse paving between unchanged adjacent CAD parcels, explicitly confirmed by user2026-10-15",
+      "geometryType": "MultiPolygon",
+      "geometrySite": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -21.997920416790294,
+              -8.861292529323691
+            ],
+            [
+              54.935471387296275,
+              -9.20978197671866
+            ],
+            [
+              54.935619602314546,
+              -17.043092567713757
+            ],
+            [
+              -22.068995294408523,
+              -16.685927538068427
+            ],
+            [
+              -21.997920416790294,
+              -8.861292529323691
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "xjit-internal-crosspath-north-middle",
+      "sourceFeatureId": "source-gap-north-middle",
+      "polygons": [
+        [
+          [
+            [
+              -38.46522541902229,
+              62.457624038822864
+            ],
+            [
+              36.16561727750009,
+              81.43328214919076
+            ],
+            [
+              34.24063934792446,
+              88.97767217835228
+            ],
+            [
+              -40.390203348835286,
+              70.00201407077095
+            ],
+            [
+              -38.46522541902229,
+              62.457624038822864
+            ]
+          ]
+        ]
+      ],
+      "heightEstimateM": 0.17,
+      "source": "Existing clear transverse paving between unchanged adjacent CAD parcels, explicitly confirmed by user2026-10-15",
+      "geometryType": "MultiPolygon",
+      "geometrySite": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -22.212777032196755,
+              -69.90794592626116
+            ],
+            [
+              54.79183786492649,
+              -70.26511095868227
+            ],
+            [
+              54.74919314368162,
+              -78.0510946710474
+            ],
+            [
+              -22.25542175299779,
+              -77.69392964138751
+            ],
+            [
+              -22.212777032196755,
+              -69.90794592626116
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "xjit-internal-crosspath-middle-south",
+      "sourceFeatureId": "source-gap-middle-south",
+      "polygons": [
+        [
+          [
+            [
+              -56.29457804761773,
+              132.58198991961007
+            ],
+            [
+              18.336264648730825,
+              151.55764802998334
+            ],
+            [
+              16.36743019529156,
+              159.31159482384675
+            ],
+            [
+              -58.263412501040676,
+              140.33593671626517
+            ],
+            [
+              -56.29457804761773,
+              132.58198991961007
+            ]
+          ]
+        ]
+      ],
+      "heightEstimateM": 0.17,
+      "source": "Existing clear transverse paving between unchanged adjacent CAD parcels, explicitly confirmed by user2026-10-15",
+      "geometryType": "MultiPolygon",
+      "geometrySite": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -22.547902168385917,
+              -142.26262923342802
+            ],
+            [
+              54.45671272856998,
+              -142.61979426589642
+            ],
+            [
+              54.42221057940333,
+              -150.6197198648515
+            ],
+            [
+              -22.582404316861357,
+              -150.26255483508794
+            ],
+            [
+              -22.547902168385917,
+              -142.26262923342802
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "safeRoadPoints": [
+    {
+      "id": "xjit-axis-north-west-60",
+      "position": [
+        -10.522125715927212,
+        0.17,
+        -64.46027835141089
+      ],
+      "sourceFeatureId": "xjit-axis-north-west",
+      "roadEdgeClearanceM": 4.130042044965652,
+      "enclosureClearanceM": 4.270042044965651
+    },
+    {
+      "id": "xjit-axis-north-west--110",
+      "position": [
+        -52.375589383003216,
+        0.17,
+        100.3087981298901
+      ],
+      "sourceFeatureId": "xjit-axis-north-west",
+      "roadEdgeClearanceM": 4.151113013610079,
+      "enclosureClearanceM": 4.291113013610078
+    },
+    {
+      "id": "xjit-axis-north-east-60",
+      "position": [
+        72.13059421068412,
+        0.17,
+        -43.85264076255213
+      ],
+      "sourceFeatureId": "xjit-axis-north-east",
+      "roadEdgeClearanceM": 4.117854373506012,
+      "enclosureClearanceM": 4.257854373506012
+    },
+    {
+      "id": "xjit-axis-north-east--110",
+      "position": [
+        30.311672536532367,
+        0.17,
+        120.9250480048589
+      ],
+      "sourceFeatureId": "xjit-axis-north-east",
+      "roadEdgeClearanceM": 4.06118907486192,
+      "enclosureClearanceM": 4.201189073232808
+    },
+    {
+      "id": "safe-crosspath-grass-northpool",
+      "position": [
+        12.835963757364315,
+        0.17,
+        16.547490922514378
+      ],
+      "sourceFeatureId": "source-gap-grass-northpool",
+      "roadEdgeClearanceM": 3.913922870619609,
+      "enclosureClearanceM": 3.913922870619609
+    },
+    {
+      "id": "safe-crosspath-north-middle",
+      "position": [
+        -2.1122930378112006,
+        0.17,
+        75.71764810872011
+      ],
+      "sourceFeatureId": "source-gap-north-middle",
+      "roadEdgeClearanceM": 3.8930488791770785,
+      "enclosureClearanceM": 3.8930488791770785
+    },
+    {
+      "id": "safe-crosspath-middle-south",
+      "position": [
+        -19.963573928257755,
+        0.17,
+        145.94679237188643
+      ],
+      "sourceFeatureId": "source-gap-middle-south",
+      "roadEdgeClearanceM": 3.999999788478562,
+      "enclosureClearanceM": 3.999999788478562
+    }
+  ],
+  "replaceObstacleIds": [
+    "ground42-restricted-lotus-lawn"
+  ],
+  "sourceGLBSHA256": null,
+  "priorInteriorSpawnsInvalid": false,
+  "runtimeRequirements": [
+    "Replace previous whole-strip obstacle with four separate forbidden parcels.",
+    "All three transverse source paths connect exterior east and west routes; do not block their mouths with fence meshes.",
+    "Human/cycle/map/preset transitions use four regions plus other existing obstacles.",
+    "Hide erroneous ground42 outer fence together with new navigation activation; original internal pool rail is replaced by equivalent north-pool ring only after new mesh succeeds."
+  ],
+  "restoredCrossways": [
+    "xjit-internal-crosspath-grass-northpool",
+    "xjit-internal-crosspath-north-middle",
+    "xjit-internal-crosspath-middle-south"
+  ],
+  "previewCamera": {
+    "footXYZ": [
+      72.13059421068412,
+      0.17,
+      -43.85264076255213
+    ],
+    "cameraXYZ": [
+      75.34147345455922,
+      2.0500225,
+      -40.022789650073726
+    ],
+    "targetXYZ": [
+      72.13059421068412,
+      1.4,
+      -43.85264076255213
+    ],
+    "fovDegrees": 68,
+    "fovAxis": "vertical",
+    "mode": "walk",
+    "viewport": [
+      960,
+      600
+    ]
+  }
+}

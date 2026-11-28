@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "sourceHandle": "50E",
+  "sourceAreaM2": 9928.502373774323,
+  "sourceBoundarySiteXY": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          55.5475757110471,
+          120.8508619561926
+        ],
+        [
+          19.370010091981385,
+          121.01473075674039
+        ],
+        [
+          19.35686437545519,
+          118.11264995507918
+        ],
+        [
+          21.20509352155932,
+          118.10427792801966
+        ],
+        [
+          21.168752762307122,
+          110.08160204686283
+        ],
+        [
+          13.05861775867379,
+          110.11833897570978
+        ],
+        [
+          13.095242911214882,
+          118.20379808314283
+        ],
+        [
+          15.04018455199548,
+          118.19498797354754
+        ],
+        [
+          15.053045872264192,
+          121.03428474554858
+        ],
+        [
+          -21.385816158654052,
+          121.19933710825717
+        ],
+        [
+          -21.997920416790294,
+          -8.861292529323691
+        ],
+        [
+          54.935471387296275,
+          -9.20978197671866
+        ],
+        [
+          55.5475757110471,
+          120.8508619561926
+        ]
+      ]
+    ]
+  },
+  "coordinateSystem": {
+    "siteRotationDegrees": -14,
+    "gltfUp": "Y",
+    "gltfPositiveZ": "south",
+    "units": "meters",
+    "worldXYZ": "[siteX*cos(-14deg)-siteY*sin(-14deg), 0.065, -(siteX*sin(-14deg)+siteY*cos(-14deg))]",
+    "yawConvention": "Right-handed glTF/Three.js positive rotation about world Y; includes siteRotationDegrees",
+    "worldMatrixLayout": "column-major"
+  },
+  "knownMappedPathsCleared": true,
+  "unmappedInternalPathsVerified": false,
+  "boundaryUnchanged": true,
+  "illustrativeClaims": {
+    "plantPositionsVerified": false,
+    "speciesVerified": false,
+    "densityVerified": false,
+    "heightVerified": false,
+    "seasonVerified": false,
+    "sourcePhotoCaptureDate": null
+  },
+  "sourcePlacementContractSHA256": "f3ec9df96b2cde64680da2906e8e737b46e8dae53673b48360674507ce96e905"
+}

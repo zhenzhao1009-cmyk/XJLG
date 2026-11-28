@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "revision": "ground43-separate-parcels-grounded-fences",
+  "sourceGLBSHA256": "c6cebda0675fcea73683ee9626bd3b15a9c07b419c1eae843878c67f5853c1cb",
+  "sourceGLBBytes": 4687428,
+  "glbFile": "lotus_parcel_fences_ground43.glb",
+  "hideCoreFeatureIds": [
+    "xjit-lotus-pond-north-source-north-chain"
+  ],
+  "expectedCorePrimitiveCounts": {
+    "xjit-lotus-pond-north-source-north-chain": 2
+  },
+  "addedFeatureIds": [
+    "xjit-ground43-50e-posts",
+    "xjit-ground43-50e-chains",
+    "xjit-ground43-35fb-posts",
+    "xjit-ground43-35fb-chains",
+    "xjit-ground43-35fe-posts",
+    "xjit-ground43-35fe-chains",
+    "xjit-ground43-3611-posts",
+    "xjit-ground43-3611-chains",
+    "xjit-internal-crosspath-grass-northpool",
+    "xjit-internal-crosspath-north-middle"
+  ],
+  "expectedAddedPrimitiveCounts": {
+    "xjit-ground43-50e-posts": 1,
+    "xjit-ground43-50e-chains": 1,
+    "xjit-ground43-35fb-posts": 1,
+    "xjit-ground43-35fb-chains": 1,
+    "xjit-ground43-35fe-posts": 1,
+    "xjit-ground43-35fe-chains": 1,
+    "xjit-ground43-3611-posts": 1,
+    "xjit-ground43-3611-chains": 1,
+    "xjit-internal-crosspath-grass-northpool": 1,
+    "xjit-internal-crosspath-north-middle": 1
+  },
+  "sourceHandleRegions": [
+    "35FB",
+    "35FE",
+    "3611",
+    "50E"
+  ],
+  "fourIndependentLoops": true,
+  "restoredPavingMeshes": [
+    {
+      "featureId": "xjit-internal-crosspath-grass-northpool",
+      "topEstimateM": 0.17
+    },
+    {
+      "featureId": "xjit-internal-crosspath-north-middle",
+      "topEstimateM": 0.17
+    }
+  ],
+  "allThreeCrossPathsOpen": true,
+  "surfaceSampling": {
+    "50E": {
+      "postCount": 267,
+      "minSurfaceZ": 0.05999946594238281,
+      "maxSurfaceZ": 0.06000041961669922,
+      "supports": [
+        "Source planted plot 50E"
+      ]
+    },
+    "35FB": {
+      "postCount": 156,
+      "minSurfaceZ": 0.23999977111816406,
+      "maxSurfaceZ": 0.24000024795532227,
+      "supports": [
+        "lotus-pond-north-source coping"
+      ]
+    },
+    "35FE": {
+      "postCount": 168,
+      "minSurfaceZ": 0.23999953269958496,
+      "maxSurfaceZ": 0.24000024795532227,
+      "supports": [
+        "lotus-pond-middle-source coping"
+      ]
+    },
+    "3611": {
+      "postCount": 164,
+      "minSurfaceZ": 0.23999977111816406,
+      "maxSurfaceZ": 0.24000024795532227,
+      "supports": [
+        "lotus-pond-south-source coping"
+      ]
+    }
+  },
+  "rootEmbedM": 0.006,
+  "heightAboveSampleEstimateM": 0.8,
+  "trueElevationsSurveyed": false,
+  "triangleCount": 148000,
+  "postCount": 755,
+  "navigationFile": "lotus_parcel_navigation_ground43.json",
+  "navigationSHA256": "aef1681adc4e1ef881ef781aa7785be393a796782943907f5dc7ea3b47177518",
+  "oldInternalRailReplacement": "Existing north-basin protection replaced by equivalent full north-basin perimeter, not deleted as a route.",
+  "oldWholeEnclosureSuperseded": true,
+  "YongquanLakeUnchanged": true,
+  "evidence": "User explicitly confirms real transverse roads are passable2026-10-15; source parcel boundaries unchanged. Heights sampled from current model surfaces, not a survey.",
+  "notes": [
+    "Four independent planting/pool forbidden regions; do not infer entire corridor prohibited.",
+    "Post width/style derives from older design/photo; placements and counts estimated.",
+    "Chain sag is naturally suspended; stone posts embed6mm into their supporting surface."
+  ],
+  "optionalRemoveIfPresent": [
+    "xjit-lotus-lawn-perimeter-posts-ground42",
+    "xjit-lotus-lawn-perimeter-chain-ground42"
+  ],
+  "navigationForVisualPatch": "Use already-published r28 four independent forbidden regions; this mesh does not restore ground42 whole-block restriction."
+}

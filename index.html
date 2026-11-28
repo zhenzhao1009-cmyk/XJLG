@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173c35">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="校园预览">
+<meta name="description" content="可交互的校园三维预览。鸟瞰校园全景，或走近图书馆、涌泉湖与教学区。">
+<title>校园三维预览</title>
+<link rel="manifest" href="./manifest.webmanifest?v=20261128-unbranded">
+<link rel="apple-touch-icon" href="./assets/install-tile-192.png" sizes="192x192">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css?v=20261128-unbranded">
+<link rel="stylesheet" href="./multiplayer.css?v=20261016-r38-multiplayer">
+</head>
+<body>
+<main data-release="20261016-r38-multiplayer" data-base-release="20261015-g22-r4" id="app" data-mode="aerial">
+<canvas id="scene" tabindex="0" aria-label="三维校园。鸟瞰：拖动旋转，双指平移缩放。步行：左侧摇杆移动，右侧拖动环视。"></canvas>
+<div class="vignette"></div>
+<header class="header"><div class="header-actions"><button id="about" class="pill quiet">模型说明 <span>↗</span></button><button id="fullscreen" class="icon-button" aria-label="进入沉浸模式或全屏" title="沉浸 / 全屏" aria-pressed="false">⛶</button></div></header>
+<div id="immersive-status" class="immersive-status" role="status" hidden></div><section class="intro"><span class="eyebrow">EXPLORE OUR CAMPUS</span><h1>走进校园，<br>看见每一处风景。</h1><p>新疆 · 阿克苏 <span>／</span> 校园三维预览</p></section>
+<div class="mode-switch" role="group" aria-label="游览模式"><button id="aerial-mode" class="active" aria-pressed="true"><span>◈</span> 鸟瞰</button><button id="walk-mode" aria-pressed="false"><span>↟</span> 漫游</button></div>
+<div class="view-tools"><button id="zoom-in" class="icon-button" aria-label="放大">＋</button><button id="zoom-out" class="icon-button" aria-label="缩小">−</button><button id="reset" class="icon-button" aria-label="回到全校鸟瞰" title="回到全校">⌂</button><button id="quality" class="icon-button" aria-label="切换画质" title="切换画质">◐</button></div>
+<div id="labels" aria-hidden="true"></div><div id="multiplayer-labels" class="multiplayer-labels" aria-hidden="true"></div><div id="multiplayer-status" class="multiplayer-status" role="status" aria-live="polite" hidden></div>
+<div class="compass" aria-label="朝向指示"><span>N</span><svg viewBox="0 0 44 44"><g id="needle"><path d="M22 5 29 30 22 26 15 30Z" fill="currentColor"/><path d="M22 5 22 26 15 30Z" fill="#a6b9a4"/></g></svg></div>
+<section id="place-card" class="place-card" hidden aria-live="polite"><button id="close-place" aria-label="关闭地标详情">×</button><span id="place-kind" class="eyebrow"></span><h2 id="place-title"></h2><p id="place-note"></p><button id="visit-place" class="text-link">走近看看 <span>↗</span></button></section>
+<div class="walk-hud"><div class="walk-caption"><span class="live-dot"></span><strong id="walk-location">校园漫步</strong><small>人物漫游 · 非实地导航</small></div><div id="joystick" class="joystick" role="group" aria-label="人物移动摇杆"><span class="stick-up">↑</span><span class="stick-left">←</span><span class="stick-right">→</span><span class="stick-down">↓</span><div id="stick" class="stick"></div></div><span class="joystick-caption">拖动移动</span><div id="look-pad" class="look-pad" aria-label="拖动环视"><svg viewBox="0 0 48 48"><path d="M8 24h32M24 8v32M8 24l5-5m-5 5 5 5m27-5-5-5m5 5-5 5M24 8l-5 5m5-5 5 5m-5 27-5-5m5 5 5-5"/></svg></div><span class="look-caption">右侧拖动环视</span><div class="travel-controls"><button id="ride" class="ride-button" aria-pressed="false">骑上电助力车</button><button id="speed" class="speed-button" aria-pressed="false">快速跑</button><span id="speedometer">站立</span></div></div>
+<footer class="bottom"><div class="route-heading"><span class="eyebrow">QUICK EXPLORE</span><strong>下一站，去哪儿？</strong></div><nav id="landmarks" aria-label="快捷地标"></nav><button id="more-places" class="more-places" aria-label="全部地标">全部地标 ↗</button></footer>
+<div class="fineprint"><span>校园三维预览</span><button id="help">操作指南</button><span id="quality-status">轻量模式</span></div>
+<div id="hint" class="hint">拖动转一转 · 双指缩放 / 平移 · 点选建筑</div>
+<div id="loading" class="loading" role="status" aria-live="polite"><h2 id="loading-title">正在载入校园预览</h2><p id="loading-detail">正在载入校园模型与场景细节，请稍候</p><div class="progress"><i id="progress"></i></div><span id="progress-text">准备三维场景与校园资料</span><button id="retry" hidden>重新加载</button><a id="fallback" href="./assets/campus-overview-neutral.jpg" target="_blank" rel="noopener" hidden>先查看校园全景图 ↗</a></div>
+<div id="rotate" class="rotate"><div class="rotate-icon">▯ ↻ ▭</div><h2>横过来，校园更开阔</h2><p>请旋转手机，并关闭竖屏方向锁定。<br>iPhone Safari 需要手动横屏。</p><button id="portrait-continue">先用竖屏看看</button></div>
+<dialog id="info-dialog"><button class="dialog-close" aria-label="关闭说明">×</button>
+<h2>校园模型说明</h2>
+<p>这里是一份可交互的校园三维预览：你可以从空中俯瞰校园全貌，也可以走进其中，沿路经过图书馆、涌泉湖、教学区与运动场。欢迎慢慢逛。</p>
+<div class="note-grid"><section><h3>怎么游览</h3>
+<p><strong>鸟瞰</strong>：拖动旋转视角，滚轮或双指缩放，右键拖动平移；点击建筑可查看详情并跳转。<br>
+<strong>漫游</strong>：轻推摇杆步行，推满慢跑；点「快速跑」可加速；右侧拖动环视。<br>
+<strong>电脑</strong>：WASD / 方向键移动，按住 Shift 加速，E 上下车；点击画面锁定鼠标后转动视角，左键出拳；Tab 打开地图选择落脚点，Esc 释放鼠标。<br>
+<strong>手机</strong>：横屏体验更佳；点小地图展开后可选择落脚点。</p>
+</section><section><h3>关于这份预览</h3>
+<p>本预览为校园环境的示意性三维表达，供教学展示与交流使用。场景中的建筑、道路与景观为模型化呈现，部分尺寸、树位与设施细节为示意估计，并非测绘成果，不用于实地导航、无障碍判断或施工依据。学校实际建筑与设施请以校方公开信息为准。</p>
+<p>本预览为纯单人模式，包含校园场景、小地图导航、人物漫游与电助力车，所有功能均可离线运行，无需登录或联网。</p>
+</section></div>
+<p class="notice">建议横屏或使用较新浏览器。低性能设备可点右下角 ◐ 切换省电画质。</p>
+<details><summary>素材来源与许可</summary>
+<p>三维引擎：Three.js（MIT）。人物模型：Microsoft Rocketbox（MIT）。枫树模型：LOLIPOP（CC BY 4.0）。草地与部分贴图：Poly Haven（CC0）。格斗动作：CMU Graphics Lab 动捕、Quaternius（CC0）。校园模型及场景配置为原项目自制，仅用于本预览展示。完整来源说明见 <code>assets/</code> 内各 SOURCE / LICENSE 文件。</p>
+</details>
+<button class="primary dialog-close-action">开始探索校园 <span>↗</span></button></dialog>
+<dialog id="places-dialog"><button class="dialog-close" aria-label="关闭全部地标">×</button><span class="eyebrow">FIND YOUR NEXT STOP</span><h2>选一个地方，走近看看。</h2><div id="all-places"></div></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</main><script type="module" src="./app.js?v=20261128-south-gate-screening"></script>
+</body></html>

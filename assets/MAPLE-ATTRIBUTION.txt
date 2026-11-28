@@ -1,0 +1,7 @@
+3D tree models by LOLIPOP (https://sketchfab.com/lolipop_1707), licensed under CC BY 4.0. Source: Maple trees pack. Mirror split/recentered author LOD meshes and reduced 2K textures to 1K, billboard to 512px. Converted to embedded GLB for this preview, without further mesh simplification or pixel resizing.
+
+Source: https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0
+Mirror: https://github.com/milnet01/Vestige/tree/main/assets/models/nature/gameready/maple
+License: https://creativecommons.org/licenses/by/4.0/
+
+Campus runtime adaptation: combined author LOD0 and LOD2, sharing six 1K mirror-derived images. Original geometry bytes and visible RGBA/alpha pixels preserved. Only fully transparent RGB edge padding, MASK alpha cutoff 0.4, and a common trunk-root transform were applied. Trees are visual substitutes, not verified campus maple species; existing selected tree locations and heights are retained.

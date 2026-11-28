@@ -1,0 +1,1085 @@
+{
+  "source": "https://polyhaven.com/a/grass_medium_02",
+  "author": "Rico Cilliers",
+  "license": "CC0",
+  "license_url": "https://polyhaven.com/license",
+  "changes": "Selected green broad curved source leaf components, removed dry/seed parts, recomposed18leaves per clump with radial orientations and uniform scale0.9-1.1. Blade lateral span broadened4x; no vertical stretching. Original2K image bytes retained; seasonal material baseColorFactor[.62,1,.55,1], MASK0.4. 3 adaptation variants798/790/784tris. Not untouched author model or site plant survey.",
+  "file": "grass_curved_green_18to20cm_2k.glb",
+  "bytes": 4402856,
+  "sha256": "806cec6a5fe3d67f9458ed17a0196e594a8372d547ec46152695e5f359a47fbb",
+  "variants": [
+    {
+      "name": "green_curved_blade_clump_1",
+      "triangles": 798,
+      "dimensions_blender_xyz_m": [
+        0.353217750787735,
+        0.4105674922466278,
+        0.2559632360935211
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "display_dimensions_blender_xyz_m": [
+        0.27197766810655594,
+        0.3161369690299034,
+        0.19709169179201128
+      ]
+    },
+    {
+      "name": "green_curved_blade_clump_2",
+      "triangles": 790,
+      "dimensions_blender_xyz_m": [
+        0.3878937363624573,
+        0.30522164702415466,
+        0.24208776652812958
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "display_dimensions_blender_xyz_m": [
+        0.2986781769990921,
+        0.2350206682085991,
+        0.1864075802266598
+      ]
+    },
+    {
+      "name": "green_curved_blade_clump_3",
+      "triangles": 784,
+      "dimensions_blender_xyz_m": [
+        0.4320186376571655,
+        0.35803133249282837,
+        0.25951069593429565
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "display_dimensions_blender_xyz_m": [
+        0.3326543509960175,
+        0.27568412601947784,
+        0.19982323586940764
+      ]
+    }
+  ],
+  "axes": "Dimensions from Blender XYZ, Z=height; exported GLB Y-up. Roots at ground0 with spread around0.",
+  "preview": "grass02-adapted-blade-lawn-normal-5m-preview.png",
+  "preview_camera": "5m distance,1.95m eye,aim1.3m,~68deg horizontal FOV,1.82m post. Continuous26x26 clusters0.2m spacing.",
+  "source_texture_byte_verification": [
+    {
+      "file": "textures/grass_medium_02_nor_gl_2k.jpg",
+      "bytes": 353362,
+      "sha256": "98ab154f35798b1e28660c28016e9a9f768859efbe86dbcb2c5bff1aebcd6318",
+      "identical_to_official_download": true
+    },
+    {
+      "file": "grass_medium_02_diff_2k.png",
+      "bytes": 3105016,
+      "sha256": "04f7de9ee8e3fccbda48c6ef715b8bd30aa707c1605add5eb679fc6e7acb7d38",
+      "identical_to_official_download": true
+    },
+    {
+      "file": "textures/grass_medium_02_arm_2k.jpg",
+      "bytes": 698115,
+      "sha256": "8878f8c5a6287c265231f0818c437a6f9dcf1d9fc01d085decf07324ecba1fd9",
+      "identical_to_official_download": true
+    }
+  ],
+  "display_scale": 0.77,
+  "approved_scope": "Small-campus preview accepted by project owner; not a claim of final quality or all-campus dense cover.",
+  "budget": "Preview used25clumps/m2,~790tris/clump;12m radius same density~8.94Mtris.110k triangle budget~139complete clumps (~5.6m2 at this density). Use a small visible preview patch; do not promise uniform full12m dense field.",
+  "combined_file": "grass_near18_mid234_shared2k.glb",
+  "combined_bytes": 4445364,
+  "combined_sha256": "14347fd20bdc336aa8a71ea725821da3666101ed646aac73cc0de49b9cfb7fd4",
+  "middle_variants": [
+    {
+      "name": "green_curved_mid_2leaves",
+      "leaves": 2,
+      "triangles": 88,
+      "dimensions_blender_xyz_m": [
+        0.1369476616382599,
+        0.15623429417610168,
+        0.19709168374538422
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    },
+    {
+      "name": "green_curved_mid_3leaves",
+      "leaves": 3,
+      "triangles": 132,
+      "dimensions_blender_xyz_m": [
+        0.21164549887180328,
+        0.16633251309394836,
+        0.18640758097171783
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    },
+    {
+      "name": "green_curved_mid_4leaves",
+      "leaves": 4,
+      "triangles": 176,
+      "dimensions_blender_xyz_m": [
+        0.2059141993522644,
+        0.22200727462768555,
+        0.19982323050498962
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    }
+  ],
+  "middle_changes": "Selected2/3/4 complete tallest bent leaves from each corresponding near clump. Same source2K image bytes verified, same tint and display heights. Sparse middle tiers are not visual-density equivalent to18leaf near cluster.",
+  "lod_file": "grass_project_lod18_6_3_shared2k.glb",
+  "lod_bytes": 4527660,
+  "lod_sha256": "2a65f81693a3d7069ce1e74cc7b2f343e7bb3bb29486a2e0c947efcaf404a3d3",
+  "project_lod_variants": [
+    {
+      "name": "green_curved_lod1_1_6leaves",
+      "leaves": 6,
+      "triangles": 264,
+      "dimensions_blender_xyz_m": [
+        0.27197766304016113,
+        0.30407026410102844,
+        0.19709168374538422
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    },
+    {
+      "name": "green_curved_lod2_1_3leaves",
+      "leaves": 3,
+      "triangles": 128,
+      "dimensions_blender_xyz_m": [
+        0.2071170210838318,
+        0.20678876340389252,
+        0.19709168374538422
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    },
+    {
+      "name": "green_curved_lod1_2_6leaves",
+      "leaves": 6,
+      "triangles": 264,
+      "dimensions_blender_xyz_m": [
+        0.23011715710163116,
+        0.20001095533370972,
+        0.18640758097171783
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    },
+    {
+      "name": "green_curved_lod2_2_3leaves",
+      "leaves": 3,
+      "triangles": 132,
+      "dimensions_blender_xyz_m": [
+        0.14117354154586792,
+        0.10470566898584366,
+        0.18640758097171783
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    },
+    {
+      "name": "green_curved_lod1_3_6leaves",
+      "leaves": 6,
+      "triangles": 260,
+      "dimensions_blender_xyz_m": [
+        0.2856372892856598,
+        0.275684118270874,
+        0.19982323050498962
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    },
+    {
+      "name": "green_curved_lod2_3_3leaves",
+      "leaves": 3,
+      "triangles": 130,
+      "dimensions_blender_xyz_m": [
+        0.281613290309906,
+        0.275684118270874,
+        0.19982323050498962
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "difference": "Subset of complete curved leaf components from corresponding18leaf near clump, no per-leaf decimation; visibly less dense."
+    }
+  ],
+  "project_lod_changes": "Selected6/3 complete bent leaves including highest tip and greedily maximizing radial angular coverage from each corresponding near clump. Same source2K image bytes verified, same tint and display heights. Sparse middle tiers are not visual-density equivalent to18leaf near cluster.",
+  "cover_lod_file": "grass_cover_lod18_shared2k.glb",
+  "cover_lod_bytes": 4473672,
+  "cover_lod_sha256": "d4611b87a69a1d55e3c8754cec35de72693d156b05b255a91e7be6dc7f234390",
+  "cover_lod_variants": [
+    {
+      "name": "green_cover_lod1_1_18leaves",
+      "family": 1,
+      "tier": 1,
+      "leaves": 18,
+      "triangles": 144,
+      "dimensions_blender_xyz_m": [
+        0.27197766304016113,
+        0.3161369562149048,
+        0.19709168374538422
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "max_leaf_bbox_coordinate_error_m": 0.0,
+      "leaf_diagnostics": [
+        {
+          "raw_pre_restore_bbox_error_m": 0.001758616417646408,
+          "source_height": 0.08827349543571472,
+          "lod_height": 0.08827349543571472,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.002172870095819235,
+          "source_height": 0.19709168374538422,
+          "lod_height": 0.19709168374538422,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0007686223834753036,
+          "source_height": 0.06702974438667297,
+          "lod_height": 0.06702974438667297,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0012003369629383087,
+          "source_height": 0.1790223866701126,
+          "lod_height": 0.1790223866701126,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 6.190594285726547e-05,
+          "source_height": 0.06654254347085953,
+          "lod_height": 0.06654254347085953,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0011847028508782387,
+          "source_height": 0.15222451090812683,
+          "lod_height": 0.15222451090812683,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014580758288502693,
+          "source_height": 0.07166604697704315,
+          "lod_height": 0.07166604697704315,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0010485374368727207,
+          "source_height": 0.07104623317718506,
+          "lod_height": 0.07104623317718506,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013704538578167558,
+          "source_height": 0.0810123085975647,
+          "lod_height": 0.0810123085975647,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0025918548926711082,
+          "source_height": 0.14042918384075165,
+          "lod_height": 0.14042918384075165,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013825483620166779,
+          "source_height": 0.06886935979127884,
+          "lod_height": 0.06886935979127884,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0,
+          "source_height": 0.15205594897270203,
+          "lod_height": 0.15205594897270203,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014529594918712974,
+          "source_height": 0.08588950335979462,
+          "lod_height": 0.08588950335979462,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0027158670127391815,
+          "source_height": 0.07843269407749176,
+          "lod_height": 0.07843269407749176,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.001943131210282445,
+          "source_height": 0.1762530505657196,
+          "lod_height": 0.1762530505657196,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0018900956492871046,
+          "source_height": 0.1714424341917038,
+          "lod_height": 0.1714424341917038,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.002444756217300892,
+          "source_height": 0.1445966511964798,
+          "lod_height": 0.1445966511964798,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.00040610553696751595,
+          "source_height": 0.1611151248216629,
+          "lod_height": 0.1611151248216629,
+          "max_bbox_coordinate_error_m": 0.0
+        }
+      ]
+    },
+    {
+      "name": "green_cover_lod2_1_18leaves",
+      "family": 1,
+      "tier": 2,
+      "leaves": 18,
+      "triangles": 72,
+      "dimensions_blender_xyz_m": [
+        0.27197766304016113,
+        0.3161369562149048,
+        0.19709168374538422
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "max_leaf_bbox_coordinate_error_m": 0.0,
+      "leaf_diagnostics": [
+        {
+          "raw_pre_restore_bbox_error_m": 0.001758616417646408,
+          "source_height": 0.08827349543571472,
+          "lod_height": 0.08827349543571472,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.002172870095819235,
+          "source_height": 0.19709168374538422,
+          "lod_height": 0.19709168374538422,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0059977248311042786,
+          "source_height": 0.06702974438667297,
+          "lod_height": 0.06702974438667297,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.004378218203783035,
+          "source_height": 0.1790223866701126,
+          "lod_height": 0.1790223866701126,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0022268295288085938,
+          "source_height": 0.06654254347085953,
+          "lod_height": 0.06654254347085953,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0011847028508782387,
+          "source_height": 0.15222451090812683,
+          "lod_height": 0.15222451090812683,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.009770622476935387,
+          "source_height": 0.07166604697704315,
+          "lod_height": 0.07166604697704315,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.007593977730721235,
+          "source_height": 0.07104623317718506,
+          "lod_height": 0.07104623317718506,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013704538578167558,
+          "source_height": 0.0810123085975647,
+          "lod_height": 0.0810123085975647,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.008322109002619982,
+          "source_height": 0.14042918384075165,
+          "lod_height": 0.14042918384075165,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.009291335940361023,
+          "source_height": 0.06886935979127884,
+          "lod_height": 0.06886935979127884,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.01194329559803009,
+          "source_height": 0.15205594897270203,
+          "lod_height": 0.15205594897270203,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014529594918712974,
+          "source_height": 0.08588950335979462,
+          "lod_height": 0.08588950335979462,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.01239916030317545,
+          "source_height": 0.07843269407749176,
+          "lod_height": 0.07843269407749176,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.00651939120143652,
+          "source_height": 0.1762530505657196,
+          "lod_height": 0.1762530505657196,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0018900956492871046,
+          "source_height": 0.1714424341917038,
+          "lod_height": 0.1714424341917038,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.00922621600329876,
+          "source_height": 0.1445966511964798,
+          "lod_height": 0.1445966511964798,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.03281924594193697,
+          "source_height": 0.1611151248216629,
+          "lod_height": 0.1611151248216629,
+          "max_bbox_coordinate_error_m": 0.0
+        }
+      ]
+    },
+    {
+      "name": "green_cover_lod1_2_18leaves",
+      "family": 2,
+      "tier": 1,
+      "leaves": 18,
+      "triangles": 144,
+      "dimensions_blender_xyz_m": [
+        0.2986781895160675,
+        0.23502066731452942,
+        0.18640758097171783
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "max_leaf_bbox_coordinate_error_m": 0.0,
+      "leaf_diagnostics": [
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014760942431166768,
+          "source_height": 0.08725707978010178,
+          "lod_height": 0.08725707978010178,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0019891716074198484,
+          "source_height": 0.18042919039726257,
+          "lod_height": 0.18042919039726257,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014346987009048462,
+          "source_height": 0.179682195186615,
+          "lod_height": 0.179682195186615,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0017233937978744507,
+          "source_height": 0.17996381223201752,
+          "lod_height": 0.17996381223201752,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0015913201496005058,
+          "source_height": 0.16069597005844116,
+          "lod_height": 0.16069597005844116,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0005113407969474792,
+          "source_height": 0.16814343631267548,
+          "lod_height": 0.16814343631267548,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0019249687902629375,
+          "source_height": 0.17959971725940704,
+          "lod_height": 0.17959971725940704,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0012795021757483482,
+          "source_height": 0.1644054502248764,
+          "lod_height": 0.1644054502248764,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0012171899434179068,
+          "source_height": 0.15639883279800415,
+          "lod_height": 0.15639883279800415,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.001367617747746408,
+          "source_height": 0.08084466308355331,
+          "lod_height": 0.08084466308355331,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014254932757467031,
+          "source_height": 0.08426588028669357,
+          "lod_height": 0.08426588028669357,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013149082660675049,
+          "source_height": 0.18640758097171783,
+          "lod_height": 0.18640758097171783,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0006726273568347096,
+          "source_height": 0.1275169551372528,
+          "lod_height": 0.1275169551372528,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.00043676048517227173,
+          "source_height": 0.13912248611450195,
+          "lod_height": 0.13912248611450195,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.006786458194255829,
+          "source_height": 0.14774927496910095,
+          "lod_height": 0.14774927496910095,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0017516198568046093,
+          "source_height": 0.07863310724496841,
+          "lod_height": 0.07863310724496841,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.00029710493981838226,
+          "source_height": 0.16308340430259705,
+          "lod_height": 0.16308340430259705,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0008050482720136642,
+          "source_height": 0.06684795767068863,
+          "lod_height": 0.06684795767068863,
+          "max_bbox_coordinate_error_m": 0.0
+        }
+      ]
+    },
+    {
+      "name": "green_cover_lod2_2_18leaves",
+      "family": 2,
+      "tier": 2,
+      "leaves": 18,
+      "triangles": 72,
+      "dimensions_blender_xyz_m": [
+        0.2986781895160675,
+        0.23502066731452942,
+        0.18640758097171783
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "max_leaf_bbox_coordinate_error_m": 0.0,
+      "leaf_diagnostics": [
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014760942431166768,
+          "source_height": 0.08725707978010178,
+          "lod_height": 0.08725707978010178,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0019891716074198484,
+          "source_height": 0.18042919039726257,
+          "lod_height": 0.18042919039726257,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.013032324612140656,
+          "source_height": 0.179682195186615,
+          "lod_height": 0.179682195186615,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.018780779093503952,
+          "source_height": 0.17996381223201752,
+          "lod_height": 0.17996381223201752,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.012257883325219154,
+          "source_height": 0.16069597005844116,
+          "lod_height": 0.16069597005844116,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.019161559641361237,
+          "source_height": 0.16814343631267548,
+          "lod_height": 0.16814343631267548,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.018174294382333755,
+          "source_height": 0.17959971725940704,
+          "lod_height": 0.17959971725940704,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0012795021757483482,
+          "source_height": 0.1644054502248764,
+          "lod_height": 0.1644054502248764,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0012171899434179068,
+          "source_height": 0.15639883279800415,
+          "lod_height": 0.15639883279800415,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.001367617747746408,
+          "source_height": 0.08084466308355331,
+          "lod_height": 0.08084466308355331,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014254932757467031,
+          "source_height": 0.08426588028669357,
+          "lod_height": 0.08426588028669357,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.018404374830424786,
+          "source_height": 0.18640758097171783,
+          "lod_height": 0.18640758097171783,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.010471055284142494,
+          "source_height": 0.1275169551372528,
+          "lod_height": 0.1275169551372528,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.012384664732962847,
+          "source_height": 0.13912248611450195,
+          "lod_height": 0.13912248611450195,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.006786458194255829,
+          "source_height": 0.14774927496910095,
+          "lod_height": 0.14774927496910095,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.01079261302947998,
+          "source_height": 0.07863310724496841,
+          "lod_height": 0.07863310724496841,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.017135879024863243,
+          "source_height": 0.16308340430259705,
+          "lod_height": 0.16308340430259705,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0008050482720136642,
+          "source_height": 0.06684795767068863,
+          "lod_height": 0.06684795767068863,
+          "max_bbox_coordinate_error_m": 0.0
+        }
+      ]
+    },
+    {
+      "name": "green_cover_lod1_3_18leaves",
+      "family": 3,
+      "tier": 1,
+      "leaves": 18,
+      "triangles": 144,
+      "dimensions_blender_xyz_m": [
+        0.33265435695648193,
+        0.275684118270874,
+        0.19982323050498962
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "max_leaf_bbox_coordinate_error_m": 0.0,
+      "leaf_diagnostics": [
+        {
+          "raw_pre_restore_bbox_error_m": 0.0,
+          "source_height": 0.13464996218681335,
+          "lod_height": 0.13464996218681335,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013606064021587372,
+          "source_height": 0.17482666671276093,
+          "lod_height": 0.17482666671276093,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0019101295620203018,
+          "source_height": 0.18029440939426422,
+          "lod_height": 0.18029440939426422,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013667368330061436,
+          "source_height": 0.08079258352518082,
+          "lod_height": 0.08079258352518082,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014150997158139944,
+          "source_height": 0.08365147560834885,
+          "lod_height": 0.08365147560834885,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014134157681837678,
+          "source_height": 0.08355194330215454,
+          "lod_height": 0.08355194330215454,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0,
+          "source_height": 0.13334611058235168,
+          "lod_height": 0.13334611058235168,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014271130785346031,
+          "source_height": 0.16978050768375397,
+          "lod_height": 0.16978050768375397,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.005074487999081612,
+          "source_height": 0.13138380646705627,
+          "lod_height": 0.13138380646705627,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.001940775429829955,
+          "source_height": 0.17603938281536102,
+          "lod_height": 0.17603938281536102,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0,
+          "source_height": 0.13770556449890137,
+          "lod_height": 0.13770556449890137,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013480111956596375,
+          "source_height": 0.16514833271503448,
+          "lod_height": 0.16514833271503448,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0011233736295253038,
+          "source_height": 0.14434422552585602,
+          "lod_height": 0.14434422552585602,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0020301453769207,
+          "source_height": 0.14879898726940155,
+          "lod_height": 0.14879898726940155,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0019500099588185549,
+          "source_height": 0.1768769919872284,
+          "lod_height": 0.1768769919872284,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0022029844112694263,
+          "source_height": 0.19982323050498962,
+          "lod_height": 0.19982323050498962,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014149172930046916,
+          "source_height": 0.0836407020688057,
+          "lod_height": 0.0836407020688057,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014461502432823181,
+          "source_height": 0.17536324262619019,
+          "lod_height": 0.17536324262619019,
+          "max_bbox_coordinate_error_m": 0.0
+        }
+      ]
+    },
+    {
+      "name": "green_cover_lod2_3_18leaves",
+      "family": 3,
+      "tier": 2,
+      "leaves": 18,
+      "triangles": 72,
+      "dimensions_blender_xyz_m": [
+        0.33265435695648193,
+        0.275684118270874,
+        0.19982323050498962
+      ],
+      "ground_anchor": [
+        0,
+        0,
+        0
+      ],
+      "max_leaf_bbox_coordinate_error_m": 0.0,
+      "leaf_diagnostics": [
+        {
+          "raw_pre_restore_bbox_error_m": 0.009299175813794136,
+          "source_height": 0.13464996218681335,
+          "lod_height": 0.13464996218681335,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013606064021587372,
+          "source_height": 0.17482666671276093,
+          "lod_height": 0.17482666671276093,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.008857094217091799,
+          "source_height": 0.18029440939426422,
+          "lod_height": 0.18029440939426422,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0013667368330061436,
+          "source_height": 0.08079258352518082,
+          "lod_height": 0.08079258352518082,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014150997158139944,
+          "source_height": 0.08365147560834885,
+          "lod_height": 0.08365147560834885,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0014134157681837678,
+          "source_height": 0.08355194330215454,
+          "lod_height": 0.08355194330215454,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.011167019605636597,
+          "source_height": 0.13334611058235168,
+          "lod_height": 0.13334611058235168,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.031165994703769684,
+          "source_height": 0.16978050768375397,
+          "lod_height": 0.16978050768375397,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.008006452582776546,
+          "source_height": 0.13138380646705627,
+          "lod_height": 0.13138380646705627,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.010515991598367691,
+          "source_height": 0.17603938281536102,
+          "lod_height": 0.17603938281536102,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.009739082306623459,
+          "source_height": 0.13770556449890137,
+          "lod_height": 0.13770556449890137,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.02991737239062786,
+          "source_height": 0.16514833271503448,
+          "lod_height": 0.16514833271503448,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0011233736295253038,
+          "source_height": 0.14434422552585602,
+          "lod_height": 0.14434422552585602,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.009035414084792137,
+          "source_height": 0.14879898726940155,
+          "lod_height": 0.14879898726940155,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0019500099588185549,
+          "source_height": 0.1768769919872284,
+          "lod_height": 0.1768769919872284,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.0022029844112694263,
+          "source_height": 0.19982323050498962,
+          "lod_height": 0.19982323050498962,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.003222949802875519,
+          "source_height": 0.0836407020688057,
+          "lod_height": 0.0836407020688057,
+          "max_bbox_coordinate_error_m": 0.0
+        },
+        {
+          "raw_pre_restore_bbox_error_m": 0.007367619313299656,
+          "source_height": 0.17536324262619019,
+          "lod_height": 0.17536324262619019,
+          "max_bbox_coordinate_error_m": 0.0
+        }
+      ]
+    }
+  ],
+  "cover_lod_changes": "All18 leaves retained. Adaptive UV perimeter cross-section sampling to4/2segments,8/4tris per leaf. Per-leaf sourceXYZbounds restored after approximation; leaf footprints and heights retained but local curvature and internal silhouette are lossy. Same original2K bytes, material tint and commonroot. Near source geometry unchanged.",
+  "release": "20261015-r24-volumegrass",
+  "publishedResource": {
+    "path": "cdn/curved-grass-cover-lods-edgepad.glb",
+    "url": "https://cdn.sayqz.com/campus-tour/20261015-r24-volumegrass/curved-grass-cover-lods-edgepad.glb",
+    "bytes": 2742572,
+    "sha256": "3c2468f2ab771fea4b372d28a62088bf07efc6a08a8e92952b88c579240477c9",
+    "mime": "model/gltf-binary",
+    "cors_origin": "https://campus.sayqz.com",
+    "cache": "public, max-age=31536000, immutable"
+  },
+  "runtimeImageAdaptation": {
+    "sourceGLBSHA256": "d4611b87a69a1d55e3c8754cec35de72693d156b05b255a91e7be6dc7f234390",
+    "derivedGLBSHA256": "3c2468f2ab771fea4b372d28a62088bf07efc6a08a8e92952b88c579240477c9",
+    "derivedBytes": 2742572,
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "transparentPixels": 3722454,
+    "rgbModifiedTransparentPixels": 3722454,
+    "alphaBitExact": true,
+    "allNonzeroAlphaPixelsBitExact": true,
+    "allOtherBufferViewsBitExact": true,
+    "oldPNGBytes": 3105016,
+    "newPNGBytes": 1373490,
+    "imageSHA256": "a84c518115c1ed23971bc240ddc532df90e155610ee4079d65570f77afc00f08",
+    "geometryMaterialsNodesUnchangedExceptImageBufferOffsetsAndDerivationExtras": true
+  },
+  "projectLODs": {
+    "leafCounts": [
+      18,
+      18,
+      18
+    ],
+    "triangles": [
+      [
+        798,
+        144,
+        72
+      ],
+      [
+        790,
+        144,
+        72
+      ],
+      [
+        784,
+        144,
+        72
+      ]
+    ],
+    "description": "Each tier keeps all18 leaf directions and per-leaf bounding extents. Middle/far approximate each curved leaf using4/2segments. Near mesh unchanged; reduced tiers are lossy project-made curve approximations, not authorLODs.",
+    "commonRoot": [
+      0,
+      0,
+      0
+    ],
+    "scale": "Near already node.scale .77; mid/far baked same finalscale. Never rescale or independently center tiers.",
+    "textureQuality": "All original2048 texture alpha and visible RGB unchanged; only fullytransparent RGB edgepadding."
+  }
+}

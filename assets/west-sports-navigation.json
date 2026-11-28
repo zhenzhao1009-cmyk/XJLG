@@ -1,0 +1,6742 @@
+{
+  "schema": "xjit.west-sports-navigation.v2",
+  "sourceGLBSHA256": "ee2bd250ec95e1d74c8efa7bbed0dc5b7f504808a8d4b4103bc2cd924044c32c",
+  "walkingGroundYEstimateM": 0.3,
+  "walkingAvatarTopYAt1_85mHeight": 2.15,
+  "lowEquipmentCollidersAt1_85mAvatar": 66,
+  "highEquipmentCollidersAboveAvatar": 72,
+  "coordinateFrame": "Source XY rotate -14 degrees into Blender XY; glTF X east, Y up, Z south. DO NOT RECENTER. Metres.",
+  "segmentColliderRadiusM": 0.075,
+  "fences": [
+    {
+      "id": "xjit-west-athletics-outer-high-fence-v1",
+      "fencePolylinesWorldXZ": [
+        [
+          [
+            -326.666733,
+            86.72576
+          ],
+          [
+            -354.339495,
+            79.702535
+          ]
+        ],
+        [
+          [
+            -359.331239,
+            78.435653
+          ],
+          [
+            -368.709831,
+            76.055407
+          ]
+        ],
+        [
+          [
+            -368.709831,
+            76.055407
+          ],
+          [
+            -371.258266,
+            75.348017
+          ]
+        ],
+        [
+          [
+            -371.258266,
+            75.348017
+          ],
+          [
+            -443.419394,
+            56.359683
+          ]
+        ],
+        [
+          [
+            -443.419394,
+            56.359683
+          ],
+          [
+            -458.686739,
+            52.338306
+          ]
+        ],
+        [
+          [
+            -458.686739,
+            52.338306
+          ],
+          [
+            -505.152273,
+            231.674322
+          ]
+        ],
+        [
+          [
+            -505.152273,
+            231.674322
+          ],
+          [
+            -479.824251,
+            235.568274
+          ]
+        ],
+        [
+          [
+            -479.824251,
+            235.568274
+          ],
+          [
+            -474.011844,
+            237.302608
+          ]
+        ],
+        [
+          [
+            -474.011844,
+            237.302608
+          ],
+          [
+            -470.871861,
+            242.441098
+          ]
+        ],
+        [
+          [
+            -470.871861,
+            242.441098
+          ],
+          [
+            -467.350686,
+            247.22285
+          ]
+        ],
+        [
+          [
+            -467.350686,
+            247.22285
+          ],
+          [
+            -463.342693,
+            251.606083
+          ]
+        ],
+        [
+          [
+            -463.342693,
+            251.606083
+          ],
+          [
+            -458.847695,
+            255.54871
+          ]
+        ],
+        [
+          [
+            -458.847695,
+            255.54871
+          ],
+          [
+            -454.034099,
+            258.986643
+          ]
+        ],
+        [
+          [
+            -454.034099,
+            258.986643
+          ],
+          [
+            -450.016691,
+            261.282269
+          ]
+        ],
+        [
+          [
+            -450.016691,
+            261.282269
+          ],
+          [
+            -445.976006,
+            263.092956
+          ]
+        ],
+        [
+          [
+            -445.976006,
+            263.092956
+          ],
+          [
+            -440.691736,
+            265.035799
+          ]
+        ],
+        [
+          [
+            -440.691736,
+            265.035799
+          ],
+          [
+            -435.278747,
+            266.494179
+          ]
+        ],
+        [
+          [
+            -435.278747,
+            266.494179
+          ],
+          [
+            -427.24884,
+            267.500456
+          ]
+        ],
+        [
+          [
+            -427.24884,
+            267.500456
+          ],
+          [
+            -422.651215,
+            267.39468
+          ]
+        ],
+        [
+          [
+            -422.651215,
+            267.39468
+          ],
+          [
+            -417.103334,
+            266.997953
+          ]
+        ],
+        [
+          [
+            -417.103334,
+            266.997953
+          ],
+          [
+            -412.777287,
+            266.321584
+          ]
+        ],
+        [
+          [
+            -412.777287,
+            266.321584
+          ],
+          [
+            -408.322426,
+            265.139687
+          ]
+        ],
+        [
+          [
+            -408.322426,
+            265.139687
+          ],
+          [
+            -405.492718,
+            264.266761
+          ]
+        ],
+        [
+          [
+            -405.492718,
+            264.266761
+          ],
+          [
+            -402.577618,
+            263.162263
+          ]
+        ],
+        [
+          [
+            -402.577618,
+            263.162263
+          ],
+          [
+            -397.167171,
+            260.508529
+          ]
+        ],
+        [
+          [
+            -397.167171,
+            260.508529
+          ],
+          [
+            -392.092111,
+            257.410432
+          ]
+        ],
+        [
+          [
+            -392.092111,
+            257.410432
+          ],
+          [
+            -381.034572,
+            260.412607
+          ]
+        ],
+        [
+          [
+            -381.034572,
+            260.412607
+          ],
+          [
+            -367.57377,
+            244.889474
+          ]
+        ]
+      ],
+      "barrierRadiusM": 0.075,
+      "gateIds": [
+        "xjit-west-athletics-gate-old-dining-v1"
+      ],
+      "minWorldY": 0.3,
+      "maxWorldY": 4.35
+    },
+    {
+      "id": "xjit-west-athletics-courts-shared-high-fence-v1",
+      "fencePolylinesWorldXZ": [
+        [
+          [
+            -326.666733,
+            86.72576
+          ],
+          [
+            -335.762249,
+            121.918251
+          ]
+        ],
+        [
+          [
+            -336.500422,
+            124.774402
+          ],
+          [
+            -336.754101,
+            125.755938
+          ]
+        ],
+        [
+          [
+            -336.754101,
+            125.755938
+          ],
+          [
+            -337.229254,
+            128.242161
+          ]
+        ],
+        [
+          [
+            -337.229254,
+            128.242161
+          ],
+          [
+            -338.279283,
+            131.948875
+          ]
+        ],
+        [
+          [
+            -338.279283,
+            131.948875
+          ],
+          [
+            -351.757255,
+            184.147563
+          ]
+        ],
+        [
+          [
+            -352.525535,
+            186.995703
+          ],
+          [
+            -367.119988,
+            242.466415
+          ]
+        ],
+        [
+          [
+            -367.119988,
+            242.466415
+          ],
+          [
+            -367.57377,
+            244.889474
+          ]
+        ]
+      ],
+      "barrierRadiusM": 0.075,
+      "gateIds": [
+        "xjit-west-badminton-gate-field-v1",
+        "xjit-west-basketball-gate-field-v1"
+      ],
+      "minWorldY": 0.3,
+      "maxWorldY": 4.35
+    },
+    {
+      "id": "xjit-west-badminton-enclosure-high-fence-v1",
+      "fencePolylinesWorldXZ": [
+        [
+          [
+            -326.666733,
+            86.72576
+          ],
+          [
+            -311.269736,
+            90.759733
+          ]
+        ],
+        [
+          [
+            -311.269736,
+            90.759733
+          ],
+          [
+            -286.334055,
+            107.257472
+          ]
+        ],
+        [
+          [
+            -286.334055,
+            107.257472
+          ],
+          [
+            -269.262502,
+            118.721927
+          ]
+        ],
+        [
+          [
+            -269.262502,
+            118.721927
+          ],
+          [
+            -274.279306,
+            138.072431
+          ]
+        ],
+        [
+          [
+            -275.024489,
+            140.92676
+          ],
+          [
+            -275.872351,
+            144.166159
+          ]
+        ],
+        [
+          [
+            -275.872351,
+            144.166159
+          ],
+          [
+            -337.229254,
+            128.242161
+          ]
+        ]
+      ],
+      "barrierRadiusM": 0.075,
+      "gateIds": [
+        "xjit-west-badminton-gate-clinic-v1"
+      ],
+      "minWorldY": 0.3,
+      "maxWorldY": 4.35
+    },
+    {
+      "id": "xjit-west-basketball-enclosure-high-fence-v1",
+      "fencePolylinesWorldXZ": [
+        [
+          [
+            -367.57377,
+            244.889474
+          ],
+          [
+            -306.027734,
+            260.961956
+          ]
+        ],
+        [
+          [
+            -306.027734,
+            260.961956
+          ],
+          [
+            -304.633067,
+            255.654124
+          ]
+        ],
+        [
+          [
+            -304.633067,
+            255.654124
+          ],
+          [
+            -291.151934,
+            202.911102
+          ]
+        ],
+        [
+          [
+            -291.151934,
+            202.911102
+          ],
+          [
+            -285.815663,
+            182.590477
+          ]
+        ],
+        [
+          [
+            -285.066386,
+            179.737219
+          ],
+          [
+            -276.411335,
+            146.778616
+          ]
+        ],
+        [
+          [
+            -276.411335,
+            146.778616
+          ],
+          [
+            -275.872351,
+            144.166159
+          ]
+        ]
+      ],
+      "barrierRadiusM": 0.075,
+      "gateIds": [
+        "xjit-west-basketball-gate-clinic-v1"
+      ],
+      "minWorldY": 0.3,
+      "maxWorldY": 4.35
+    }
+  ],
+  "gates": [
+    {
+      "id": "xjit-west-athletics-gate-old-dining-v1",
+      "fenceId": "xjit-west-athletics-outer-high-fence-v1",
+      "fenceIndex": 0,
+      "distanceAlongFenceM": 31.125085846329398,
+      "centerSite": [
+        -327.10728610257644,
+        -163.0466924395803
+      ],
+      "centerWorldXZ": [
+        -356.835367,
+        79.069094
+      ],
+      "clearWidthM": 5.0,
+      "widthVerified": false,
+      "positionVerified": false,
+      "layoutAuthorization": "owner permits sensible approximate gate placement",
+      "purpose": "faces old dining; sole exterior athletics gate",
+      "connects": [
+        "outside",
+        "athletics"
+      ],
+      "openingEndpointsSite": [
+        [
+          -324.6073081702869,
+          -163.057196632329
+        ],
+        [
+          -329.607264034866,
+          -163.0361882468316
+        ]
+      ],
+      "portalPostCentersSite": [
+        [
+          -324.5323088323182,
+          -163.05751175811145
+        ],
+        [
+          -329.68226337283465,
+          -163.03587312104918
+        ]
+      ],
+      "portalPostRadiusM": 0.075,
+      "openingEndpointsWorldXZ": [
+        [
+          -354.41219,
+          79.684086
+        ],
+        [
+          -359.258543,
+          78.454103
+        ]
+      ],
+      "traversalEndpointsWorldXZ": [
+        [
+          -356.097377,
+          76.161282
+        ],
+        [
+          -357.573357,
+          81.976906
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-gate-field-v1",
+      "fenceId": "xjit-west-athletics-courts-shared-high-fence-v1",
+      "fenceIndex": 1,
+      "distanceAlongFenceM": 37.82386222850492,
+      "centerSite": [
+        -296.30662135812577,
+        -200.99994325360194
+      ],
+      "centerWorldXZ": [
+        -336.131336,
+        123.346326
+      ],
+      "clearWidthM": 2.8,
+      "widthVerified": false,
+      "positionVerified": false,
+      "layoutAuthorization": "owner permits sensible approximate gate placement",
+      "purpose": "field to badminton",
+      "connects": [
+        "athletics",
+        "badminton"
+      ],
+      "openingEndpointsSite": [
+        [
+          -296.29462351140575,
+          -199.5999946646623
+        ],
+        [
+          -296.3186192048458,
+          -202.3998918425416
+        ]
+      ],
+      "portalPostCentersSite": [
+        [
+          -296.2939807696172,
+          -199.52499741882625
+        ],
+        [
+          -296.31926194663436,
+          -202.47488908837764
+        ]
+      ],
+      "portalPostRadiusM": 0.075,
+      "openingEndpointsWorldXZ": [
+        [
+          -335.781016,
+          121.990865
+        ],
+        [
+          -336.481655,
+          124.701788
+        ]
+      ],
+      "traversalEndpointsWorldXZ": [
+        [
+          -339.035896,
+          122.595641
+        ],
+        [
+          -333.226775,
+          124.097011
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-gate-field-v1",
+      "fenceId": "xjit-west-athletics-courts-shared-high-fence-v1",
+      "fenceIndex": 1,
+      "distanceAlongFenceM": 102.08209495750073,
+      "centerSite": [
+        -296.7861028130788,
+        -265.25009185376143
+      ],
+      "centerWorldXZ": [
+        -352.140092,
+        185.571974
+      ],
+      "clearWidthM": 2.8,
+      "widthVerified": false,
+      "positionVerified": false,
+      "layoutAuthorization": "owner permits sensible approximate gate placement",
+      "purpose": "field to basketball; near existing central gap",
+      "connects": [
+        "athletics",
+        "basketball"
+      ],
+      "openingEndpointsSite": [
+        [
+          -296.7531150284102,
+          -263.8504805484117
+        ],
+        [
+          -296.8190905977474,
+          -266.64970315911114
+        ]
+      ],
+      "portalPostCentersSite": [
+        [
+          -296.7513478256601,
+          -263.77550137133943
+        ],
+        [
+          -296.8208578004975,
+          -266.72468233618343
+        ]
+      ],
+      "portalPostRadiusM": 0.075,
+      "openingEndpointsWorldXZ": [
+        [
+          -351.769488,
+          184.221918
+        ],
+        [
+          -352.510697,
+          186.92203
+        ]
+      ],
+      "traversalEndpointsWorldXZ": [
+        [
+          -355.03307,
+          184.777821
+        ],
+        [
+          -349.247114,
+          186.366126
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-gate-clinic-v1",
+      "fenceId": "xjit-west-badminton-enclosure-high-fence-v1",
+      "fenceIndex": 2,
+      "distanceAlongFenceM": 87.8449960493169,
+      "centerSite": [
+        -232.74464013612572,
+        -201.80017888728074
+      ],
+      "centerWorldXZ": [
+        -274.651011,
+        139.499827
+      ],
+      "clearWidthM": 2.8,
+      "widthVerified": false,
+      "positionVerified": false,
+      "layoutAuthorization": "owner permits sensible approximate gate placement",
+      "purpose": "clinic-side badminton entrance",
+      "connects": [
+        "outside-clinic-side",
+        "badminton"
+      ],
+      "openingEndpointsSite": [
+        [
+          -232.7283362670333,
+          -200.40027382483805
+        ],
+        [
+          -232.76094400521814,
+          -203.20008394972342
+        ]
+      ],
+      "portalPostCentersSite": [
+        [
+          -232.72746284547478,
+          -200.32527891077865
+        ],
+        [
+          -232.76181742677667,
+          -203.27507886378282
+        ]
+      ],
+      "portalPostRadiusM": 0.075,
+      "openingEndpointsWorldXZ": [
+        [
+          -274.296524,
+          138.145449
+        ],
+        [
+          -275.005499,
+          140.854204
+        ]
+      ],
+      "traversalEndpointsWorldXZ": [
+        [
+          -277.553249,
+          138.740211
+        ],
+        [
+          -271.748774,
+          140.259442
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-gate-clinic-v1",
+      "fenceId": "xjit-west-basketball-enclosure-high-fence-v1",
+      "fenceIndex": 3,
+      "distanceAlongFenceM": 146.02132190805662,
+      "centerSite": [
+        -233.1347047002847,
+        -244.83694137988562
+      ],
+      "centerWorldXZ": [
+        -285.441025,
+        181.163848
+      ],
+      "clearWidthM": 2.8,
+      "widthVerified": false,
+      "positionVerified": false,
+      "layoutAuthorization": "owner permits sensible approximate gate placement",
+      "purpose": "clinic-side basketball entrance",
+      "connects": [
+        "outside-clinic-side",
+        "basketball"
+      ],
+      "openingEndpointsSite": [
+        [
+          -233.15214721211132,
+          -246.23683271809054
+        ],
+        [
+          -233.11726218845806,
+          -243.4370500416807
+        ]
+      ],
+      "portalPostCentersSite": [
+        [
+          -233.15308163238777,
+          -246.31182689692295
+        ],
+        [
+          -233.1163277681816,
+          -243.36205586284828
+        ]
+      ],
+      "portalPostRadiusM": 0.075,
+      "openingEndpointsWorldXZ": [
+        [
+          -285.796613,
+          182.517937
+        ],
+        [
+          -285.085436,
+          179.809759
+        ]
+      ],
+      "traversalEndpointsWorldXZ": [
+        [
+          -282.539406,
+          181.925824
+        ],
+        [
+          -288.342644,
+          180.401872
+        ]
+      ]
+    }
+  ],
+  "equipmentColliders": [
+    {
+      "id": "xjit-west-badminton-p7-court-01-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -325.9134556,
+        125.2329727
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -325.9134556,
+        125.2329727
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.3841623,
+        119.3277833
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.3841623,
+        119.3277833
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -325.9134556,
+          125.2329727
+        ],
+        [
+          -324.3841623,
+          119.3277833
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.1968894,
+        130.5980344
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.1968894,
+        130.5980344
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -303.6675962,
+        124.692845
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -303.6675962,
+        124.692845
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -305.1968894,
+          130.5980344
+        ],
+        [
+          -303.6675962,
+          124.692845
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -284.4803233,
+        135.9630961
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -284.4803233,
+        135.9630961
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -282.95103,
+        130.0579066
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -282.95103,
+        130.0579066
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -284.4803233,
+          135.9630961
+        ],
+        [
+          -282.95103,
+          130.0579066
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -322.6041653,
+        112.4545301
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -322.6041653,
+        112.4545301
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -321.0748721,
+        106.5493407
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -321.0748721,
+        106.5493407
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -322.6041653,
+          112.4545301
+        ],
+        [
+          -321.0748721,
+          106.5493407
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -301.8875991,
+        117.8195917
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -301.8875991,
+        117.8195917
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -300.3583058,
+        111.9144023
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -300.3583058,
+        111.9144023
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -301.8875991,
+          117.8195917
+        ],
+        [
+          -300.3583058,
+          111.9144023
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -281.1710329,
+        123.1846533
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -281.1710329,
+        123.1846533
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -279.6417396,
+        117.2794639
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -279.6417396,
+        117.2794639
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -281.1710329,
+          123.1846533
+        ],
+        [
+          -279.6417396,
+          117.2794639
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -335.1693977,
+          165.0231684
+        ],
+        [
+          -334.3465435,
+          165.2362667
+        ],
+        [
+          -334.0958397,
+          164.2682028
+        ],
+        [
+          -334.9186939,
+          164.0551046
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -334.6326187,
+        164.6456856
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -334.6326187,
+          164.6456856
+        ],
+        [
+          -333.9557184,
+          162.0319132
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -334.6326187,
+          164.6456856
+        ],
+        [
+          -333.9557184,
+          162.0319132
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -334.8352491,
+          161.8382259
+        ],
+        [
+          -333.0927342,
+          162.2894928
+        ],
+        [
+          -333.0761877,
+          162.2256006
+        ],
+        [
+          -334.8187026,
+          161.7743337
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -333.8617045,
+        161.6688893
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -327.3975795,
+          135.0131894
+        ],
+        [
+          -326.5747253,
+          135.2262876
+        ],
+        [
+          -326.3240215,
+          134.2582238
+        ],
+        [
+          -327.1468757,
+          134.0451255
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -326.8608005,
+        134.6357066
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -326.8608005,
+          134.6357066
+        ],
+        [
+          -327.5377008,
+          137.2494789
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -326.8608005,
+          134.6357066
+        ],
+        [
+          -327.5377008,
+          137.2494789
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -328.4172315,
+          137.0557916
+        ],
+        [
+          -326.6747166,
+          137.5070585
+        ],
+        [
+          -326.6581701,
+          137.4431663
+        ],
+        [
+          -328.400685,
+          136.9918994
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -327.6317147,
+        137.6125029
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -316.5866766,
+          169.8356186
+        ],
+        [
+          -315.7638224,
+          170.0487169
+        ],
+        [
+          -315.5131186,
+          169.080653
+        ],
+        [
+          -316.3359728,
+          168.8675548
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -316.0498976,
+        169.4581358
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -316.0498976,
+          169.4581358
+        ],
+        [
+          -315.3729973,
+          166.8443635
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -316.0498976,
+          169.4581358
+        ],
+        [
+          -315.3729973,
+          166.8443635
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -316.252528,
+          166.6506761
+        ],
+        [
+          -314.5100131,
+          167.101943
+        ],
+        [
+          -314.4934666,
+          167.0380508
+        ],
+        [
+          -316.2359815,
+          166.5867839
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -315.2789834,
+        166.4813395
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -308.8148584,
+          139.8256396
+        ],
+        [
+          -307.9920041,
+          140.0387378
+        ],
+        [
+          -307.7413003,
+          139.070674
+        ],
+        [
+          -308.5641546,
+          138.8575758
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -308.2780794,
+        139.4481568
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -308.2780794,
+          139.4481568
+        ],
+        [
+          -308.9549797,
+          142.0619292
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -308.2780794,
+          139.4481568
+        ],
+        [
+          -308.9549797,
+          142.0619292
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -309.8345104,
+          141.8682418
+        ],
+        [
+          -308.0919954,
+          142.3195087
+        ],
+        [
+          -308.075449,
+          142.2556165
+        ],
+        [
+          -309.8179639,
+          141.8043496
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -309.0489936,
+        142.4249531
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -298.0039555,
+          174.6480689
+        ],
+        [
+          -297.1811012,
+          174.8611671
+        ],
+        [
+          -296.9303974,
+          173.8931033
+        ],
+        [
+          -297.7532517,
+          173.680005
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -297.4671765,
+        174.2705861
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -297.4671765,
+          174.2705861
+        ],
+        [
+          -296.7902762,
+          171.6568137
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -297.4671765,
+          174.2705861
+        ],
+        [
+          -296.7902762,
+          171.6568137
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -297.6698069,
+          171.4631264
+        ],
+        [
+          -295.9272919,
+          171.9143932
+        ],
+        [
+          -295.9107455,
+          171.850501
+        ],
+        [
+          -297.6532604,
+          171.3992342
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -296.6962622,
+        171.2937898
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -290.2321373,
+          144.6380898
+        ],
+        [
+          -289.409283,
+          144.8511881
+        ],
+        [
+          -289.1585792,
+          143.8831242
+        ],
+        [
+          -289.9814335,
+          143.670026
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -289.6953583,
+        144.260607
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -289.6953583,
+          144.260607
+        ],
+        [
+          -290.3722586,
+          146.8743794
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -289.6953583,
+          144.260607
+        ],
+        [
+          -290.3722586,
+          146.8743794
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -291.2517892,
+          146.6806921
+        ],
+        [
+          -289.5092743,
+          147.1319589
+        ],
+        [
+          -289.4927279,
+          147.0680667
+        ],
+        [
+          -291.2352428,
+          146.6167999
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -290.4662725,
+        147.2374033
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -343.2423261,
+          196.1958495
+        ],
+        [
+          -342.4194718,
+          196.4089477
+        ],
+        [
+          -342.168768,
+          195.4408839
+        ],
+        [
+          -342.9916223,
+          195.2277856
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -342.7055471,
+        195.8183667
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -342.7055471,
+          195.8183667
+        ],
+        [
+          -342.0286468,
+          193.2045943
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -342.7055471,
+          195.8183667
+        ],
+        [
+          -342.0286468,
+          193.2045943
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -342.9081774,
+          193.010907
+        ],
+        [
+          -341.1656625,
+          193.4621738
+        ],
+        [
+          -341.1491161,
+          193.3982816
+        ],
+        [
+          -342.891631,
+          192.9470148
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -341.9346328,
+        192.8415704
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -335.4705079,
+          166.1858704
+        ],
+        [
+          -334.6476536,
+          166.3989687
+        ],
+        [
+          -334.3969498,
+          165.4309048
+        ],
+        [
+          -335.2198041,
+          165.2178066
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -334.9337288,
+        165.8083876
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -334.9337288,
+          165.8083876
+        ],
+        [
+          -335.6106291,
+          168.42216
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -334.9337288,
+          165.8083876
+        ],
+        [
+          -335.6106291,
+          168.42216
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -336.4901598,
+          168.2284727
+        ],
+        [
+          -334.7476449,
+          168.6797395
+        ],
+        [
+          -334.7310985,
+          168.6158473
+        ],
+        [
+          -336.4736134,
+          168.1645805
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -335.7046431,
+        168.7851839
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -324.659605,
+          201.0082997
+        ],
+        [
+          -323.8367507,
+          201.2213979
+        ],
+        [
+          -323.5860469,
+          200.2533341
+        ],
+        [
+          -324.4089012,
+          200.0402358
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.1228259,
+        200.6308169
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -324.1228259,
+          200.6308169
+        ],
+        [
+          -323.4459256,
+          198.0170445
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -324.1228259,
+          200.6308169
+        ],
+        [
+          -323.4459256,
+          198.0170445
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -324.3254563,
+          197.8233572
+        ],
+        [
+          -322.5829414,
+          198.2746241
+        ],
+        [
+          -322.566395,
+          198.2107318
+        ],
+        [
+          -324.3089099,
+          197.759465
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -323.3519117,
+        197.6540206
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -316.8877868,
+          170.9983207
+        ],
+        [
+          -316.0649325,
+          171.2114189
+        ],
+        [
+          -315.8142287,
+          170.2433551
+        ],
+        [
+          -316.6370829,
+          170.0302568
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -316.3510077,
+        170.6208379
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -316.3510077,
+          170.6208379
+        ],
+        [
+          -317.027908,
+          173.2346102
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -316.3510077,
+          170.6208379
+        ],
+        [
+          -317.027908,
+          173.2346102
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -317.9074387,
+          173.0409229
+        ],
+        [
+          -316.1649238,
+          173.4921898
+        ],
+        [
+          -316.1483773,
+          173.4282975
+        ],
+        [
+          -317.8908922,
+          172.9770307
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -317.1219219,
+        173.5976342
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -306.0768839,
+          205.8207499
+        ],
+        [
+          -305.2540296,
+          206.0338482
+        ],
+        [
+          -305.0033258,
+          205.0657843
+        ],
+        [
+          -305.82618,
+          204.8526861
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.5401048,
+        205.4432671
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -305.5401048,
+          205.4432671
+        ],
+        [
+          -304.8632045,
+          202.8294948
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -305.5401048,
+          205.4432671
+        ],
+        [
+          -304.8632045,
+          202.8294948
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -305.7427352,
+          202.6358074
+        ],
+        [
+          -304.0002203,
+          203.0870743
+        ],
+        [
+          -303.9836738,
+          203.0231821
+        ],
+        [
+          -305.7261887,
+          202.5719152
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -304.7691906,
+        202.4664708
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -298.3050656,
+          175.8107709
+        ],
+        [
+          -297.4822114,
+          176.0238691
+        ],
+        [
+          -297.2315076,
+          175.0558053
+        ],
+        [
+          -298.0543618,
+          174.842707
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -297.7682866,
+        175.4332881
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -297.7682866,
+          175.4332881
+        ],
+        [
+          -298.4451869,
+          178.0470605
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -297.7682866,
+          175.4332881
+        ],
+        [
+          -298.4451869,
+          178.0470605
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -299.3247176,
+          177.8533731
+        ],
+        [
+          -297.5822027,
+          178.30464
+        ],
+        [
+          -297.5656562,
+          178.2407478
+        ],
+        [
+          -299.3081711,
+          177.7894809
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -298.5392008,
+        178.4100844
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -351.3125976,
+          227.3582712
+        ],
+        [
+          -350.4897433,
+          227.5713695
+        ],
+        [
+          -350.2390395,
+          226.6033056
+        ],
+        [
+          -351.0618937,
+          226.3902074
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -350.7758185,
+        226.9807884
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -350.7758185,
+          226.9807884
+        ],
+        [
+          -350.0989182,
+          224.3670161
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -350.7758185,
+          226.9807884
+        ],
+        [
+          -350.0989182,
+          224.3670161
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -350.9784489,
+          224.1733287
+        ],
+        [
+          -349.235934,
+          224.6245956
+        ],
+        [
+          -349.2193875,
+          224.5607034
+        ],
+        [
+          -350.9619024,
+          224.1094365
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -350.0049043,
+        224.0039921
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -343.5407793,
+          197.3482922
+        ],
+        [
+          -342.7179251,
+          197.5613904
+        ],
+        [
+          -342.4672213,
+          196.5933266
+        ],
+        [
+          -343.2900755,
+          196.3802284
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -343.0040003,
+        196.9708094
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -343.0040003,
+          196.9708094
+        ],
+        [
+          -343.6809006,
+          199.5845818
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -343.0040003,
+          196.9708094
+        ],
+        [
+          -343.6809006,
+          199.5845818
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -344.5604313,
+          199.3908944
+        ],
+        [
+          -342.8179164,
+          199.8421613
+        ],
+        [
+          -342.8013699,
+          199.7782691
+        ],
+        [
+          -344.5438848,
+          199.3270022
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -343.7749145,
+        199.9476057
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -332.7325293,
+          232.1809651
+        ],
+        [
+          -331.909675,
+          232.3940633
+        ],
+        [
+          -331.6589712,
+          231.4259995
+        ],
+        [
+          -332.4818255,
+          231.2129013
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -332.1957502,
+        231.8034823
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -332.1957502,
+          231.8034823
+        ],
+        [
+          -331.5188499,
+          229.1897099
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -332.1957502,
+          231.8034823
+        ],
+        [
+          -331.5188499,
+          229.1897099
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -332.3983806,
+          228.9960226
+        ],
+        [
+          -330.6558657,
+          229.4472895
+        ],
+        [
+          -330.6393193,
+          229.3833973
+        ],
+        [
+          -332.3818342,
+          228.9321304
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -331.424836,
+        228.826686
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -324.9607111,
+          202.1709861
+        ],
+        [
+          -324.1378568,
+          202.3840843
+        ],
+        [
+          -323.887153,
+          201.4160205
+        ],
+        [
+          -324.7100072,
+          201.2029222
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.423932,
+        201.7935033
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -324.423932,
+          201.7935033
+        ],
+        [
+          -325.1008323,
+          204.4072756
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -324.423932,
+          201.7935033
+        ],
+        [
+          -325.1008323,
+          204.4072756
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -325.980363,
+          204.2135883
+        ],
+        [
+          -324.2378481,
+          204.6648552
+        ],
+        [
+          -324.2213016,
+          204.600963
+        ],
+        [
+          -325.9638165,
+          204.1496961
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -325.1948462,
+        204.7702996
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -314.1498082,
+          236.9934153
+        ],
+        [
+          -313.3269539,
+          237.2065136
+        ],
+        [
+          -313.0762501,
+          236.2384497
+        ],
+        [
+          -313.8991043,
+          236.0253515
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -313.6130291,
+        236.6159325
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -313.6130291,
+          236.6159325
+        ],
+        [
+          -312.9361288,
+          234.0021602
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -313.6130291,
+          236.6159325
+        ],
+        [
+          -312.9361288,
+          234.0021602
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -313.8156595,
+          233.8084728
+        ],
+        [
+          -312.0731446,
+          234.2597397
+        ],
+        [
+          -312.0565981,
+          234.1958475
+        ],
+        [
+          -313.799113,
+          233.7445806
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -312.8421149,
+        233.6391362
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -306.3779899,
+          206.9834363
+        ],
+        [
+          -305.5551357,
+          207.1965345
+        ],
+        [
+          -305.3044319,
+          206.2284707
+        ],
+        [
+          -306.1272861,
+          206.0153725
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.8412109,
+        206.6059535
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -305.8412109,
+          206.6059535
+        ],
+        [
+          -306.5181112,
+          209.2197259
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -305.8412109,
+          206.6059535
+        ],
+        [
+          -306.5181112,
+          209.2197259
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -307.3976419,
+          209.0260385
+        ],
+        [
+          -305.655127,
+          209.4773054
+        ],
+        [
+          -305.6385805,
+          209.4134132
+        ],
+        [
+          -307.3810954,
+          208.9621463
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -306.6121251,
+        209.5827498
+      ],
+      "radiusM": 0.243
+    }
+  ],
+  "equipmentCollisionCounts": {
+    "badmintonPosts": 12,
+    "badmintonNets": 6,
+    "basketballHoopAssemblies": 18,
+    "colliderPrimitives": 138
+  },
+  "collisionContract": "Fence gaps already removed. Use equipment collider minWorldY/maxWorldY to avoid blocking routes under overhead arms. Expand each collider by avatar radius/height as appropriate. All world XZ points are already rotated into campus frame.",
+  "asBuiltVerified": false,
+  "replaceCollisionNamespace": "west-sports",
+  "preserveOtherCollisionNamespaces": true,
+  "preserveGround31AndR12FootballGoals": true,
+  "removeOldSportsEquipmentCollisionPrefixes": [
+    "xjit-west-badminton-court-estimate-",
+    "xjit-west-basketball-court-estimate-",
+    "xjit-west-badminton-p7-court-",
+    "xjit-west-basketball-p7-court-"
+  ],
+  "gateFrameColliders": [
+    {
+      "id": "xjit-west-athletics-gate-old-dining-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -354.3394946347676,
+        79.70253546004236
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-athletics-gate-old-dining-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -359.33123865585003,
+        78.43565281828457
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-athletics-gate-old-dining-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -354.3394946347676,
+          79.70253546004236
+        ],
+        [
+          -359.33123865585003,
+          78.43565281828457
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-badminton-gate-field-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -335.7622488571431,
+        121.91825079815905
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-field-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -336.5004224596696,
+        124.77440200783494
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-field-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -335.7622488571431,
+          121.91825079815905
+        ],
+        [
+          -336.5004224596696,
+          124.77440200783494
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-basketball-gate-field-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -351.7496338663869,
+        184.1495930891789
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-field-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -352.5305505473867,
+        186.9943547905058
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-field-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -351.7496338663869,
+          184.1495930891789
+        ],
+        [
+          -352.5305505473867,
+          186.9943547905058
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-badminton-gate-clinic-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -274.2775337966477,
+        138.07289302249703
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-clinic-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -275.02448909633347,
+        140.92676018483502
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-clinic-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -274.2775337966477,
+          138.07289302249703
+        ],
+        [
+          -275.02448909633347,
+          140.92676018483502
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-basketball-gate-clinic-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -285.8156627475052,
+        182.59047749590604
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-clinic-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -285.0663864299935,
+        179.73721883255004
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-clinic-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -285.8156627475052,
+          182.59047749590604
+        ],
+        [
+          -285.0663864299935,
+          179.73721883255004
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    }
+  ],
+  "allObstacleColliders": [
+    {
+      "id": "xjit-west-badminton-p7-court-01-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -325.9134556,
+        125.2329727
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -325.9134556,
+        125.2329727
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.3841623,
+        119.3277833
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.3841623,
+        119.3277833
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-01-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -325.9134556,
+          125.2329727
+        ],
+        [
+          -324.3841623,
+          119.3277833
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.1968894,
+        130.5980344
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.1968894,
+        130.5980344
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -303.6675962,
+        124.692845
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -303.6675962,
+        124.692845
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-02-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -305.1968894,
+          130.5980344
+        ],
+        [
+          -303.6675962,
+          124.692845
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -284.4803233,
+        135.9630961
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -284.4803233,
+        135.9630961
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -282.95103,
+        130.0579066
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -282.95103,
+        130.0579066
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-03-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -284.4803233,
+          135.9630961
+        ],
+        [
+          -282.95103,
+          130.0579066
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -322.6041653,
+        112.4545301
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -322.6041653,
+        112.4545301
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -321.0748721,
+        106.5493407
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -321.0748721,
+        106.5493407
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-04-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -322.6041653,
+          112.4545301
+        ],
+        [
+          -321.0748721,
+          106.5493407
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -301.8875991,
+        117.8195917
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -301.8875991,
+        117.8195917
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -300.3583058,
+        111.9144023
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -300.3583058,
+        111.9144023
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-05-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -301.8875991,
+          117.8195917
+        ],
+        [
+          -300.3583058,
+          111.9144023
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-net-post--1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -281.1710329,
+        123.1846533
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-post-foot--1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -281.1710329,
+        123.1846533
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-net-post-1",
+      "role": "badminton post",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -279.6417396,
+        117.2794639
+      ],
+      "radiusM": 0.035
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-post-foot-1",
+      "role": "badminton post foot",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.355,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -279.6417396,
+        117.2794639
+      ],
+      "radiusM": 0.1
+    },
+    {
+      "id": "xjit-west-badminton-p7-court-06-net",
+      "role": "badminton net",
+      "shape": "segment",
+      "minWorldY": 1.064,
+      "maxWorldY": 1.85,
+      "source": "matching ground37 owner-corrected badminton mesh; rigid +90 degree rotation and estimated new center",
+      "asBuiltVerified": false,
+      "radiusM": 0.012,
+      "polylineWorldXZ": [
+        [
+          -281.1710329,
+          123.1846533
+        ],
+        [
+          -279.6417396,
+          117.2794639
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -335.1693977,
+          165.0231684
+        ],
+        [
+          -334.3465435,
+          165.2362667
+        ],
+        [
+          -334.0958397,
+          164.2682028
+        ],
+        [
+          -334.9186939,
+          164.0551046
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -334.6326187,
+        164.6456856
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -334.6326187,
+          164.6456856
+        ],
+        [
+          -333.9557184,
+          162.0319132
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -334.6326187,
+          164.6456856
+        ],
+        [
+          -333.9557184,
+          162.0319132
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -334.8352491,
+          161.8382259
+        ],
+        [
+          -333.0927342,
+          162.2894928
+        ],
+        [
+          -333.0761877,
+          162.2256006
+        ],
+        [
+          -334.8187026,
+          161.7743337
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -333.8617045,
+        161.6688893
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -327.3975795,
+          135.0131894
+        ],
+        [
+          -326.5747253,
+          135.2262876
+        ],
+        [
+          -326.3240215,
+          134.2582238
+        ],
+        [
+          -327.1468757,
+          134.0451255
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -326.8608005,
+        134.6357066
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -326.8608005,
+          134.6357066
+        ],
+        [
+          -327.5377008,
+          137.2494789
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -326.8608005,
+          134.6357066
+        ],
+        [
+          -327.5377008,
+          137.2494789
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -328.4172315,
+          137.0557916
+        ],
+        [
+          -326.6747166,
+          137.5070585
+        ],
+        [
+          -326.6581701,
+          137.4431663
+        ],
+        [
+          -328.400685,
+          136.9918994
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-01-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -327.6317147,
+        137.6125029
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -316.5866766,
+          169.8356186
+        ],
+        [
+          -315.7638224,
+          170.0487169
+        ],
+        [
+          -315.5131186,
+          169.080653
+        ],
+        [
+          -316.3359728,
+          168.8675548
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -316.0498976,
+        169.4581358
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -316.0498976,
+          169.4581358
+        ],
+        [
+          -315.3729973,
+          166.8443635
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -316.0498976,
+          169.4581358
+        ],
+        [
+          -315.3729973,
+          166.8443635
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -316.252528,
+          166.6506761
+        ],
+        [
+          -314.5100131,
+          167.101943
+        ],
+        [
+          -314.4934666,
+          167.0380508
+        ],
+        [
+          -316.2359815,
+          166.5867839
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -315.2789834,
+        166.4813395
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -308.8148584,
+          139.8256396
+        ],
+        [
+          -307.9920041,
+          140.0387378
+        ],
+        [
+          -307.7413003,
+          139.070674
+        ],
+        [
+          -308.5641546,
+          138.8575758
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -308.2780794,
+        139.4481568
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -308.2780794,
+          139.4481568
+        ],
+        [
+          -308.9549797,
+          142.0619292
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -308.2780794,
+          139.4481568
+        ],
+        [
+          -308.9549797,
+          142.0619292
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -309.8345104,
+          141.8682418
+        ],
+        [
+          -308.0919954,
+          142.3195087
+        ],
+        [
+          -308.075449,
+          142.2556165
+        ],
+        [
+          -309.8179639,
+          141.8043496
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-02-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -309.0489936,
+        142.4249531
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -298.0039555,
+          174.6480689
+        ],
+        [
+          -297.1811012,
+          174.8611671
+        ],
+        [
+          -296.9303974,
+          173.8931033
+        ],
+        [
+          -297.7532517,
+          173.680005
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -297.4671765,
+        174.2705861
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -297.4671765,
+          174.2705861
+        ],
+        [
+          -296.7902762,
+          171.6568137
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -297.4671765,
+          174.2705861
+        ],
+        [
+          -296.7902762,
+          171.6568137
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -297.6698069,
+          171.4631264
+        ],
+        [
+          -295.9272919,
+          171.9143932
+        ],
+        [
+          -295.9107455,
+          171.850501
+        ],
+        [
+          -297.6532604,
+          171.3992342
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -296.6962622,
+        171.2937898
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -290.2321373,
+          144.6380898
+        ],
+        [
+          -289.409283,
+          144.8511881
+        ],
+        [
+          -289.1585792,
+          143.8831242
+        ],
+        [
+          -289.9814335,
+          143.670026
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -289.6953583,
+        144.260607
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -289.6953583,
+          144.260607
+        ],
+        [
+          -290.3722586,
+          146.8743794
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -289.6953583,
+          144.260607
+        ],
+        [
+          -290.3722586,
+          146.8743794
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -291.2517892,
+          146.6806921
+        ],
+        [
+          -289.5092743,
+          147.1319589
+        ],
+        [
+          -289.4927279,
+          147.0680667
+        ],
+        [
+          -291.2352428,
+          146.6167999
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-03-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -290.4662725,
+        147.2374033
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -343.2423261,
+          196.1958495
+        ],
+        [
+          -342.4194718,
+          196.4089477
+        ],
+        [
+          -342.168768,
+          195.4408839
+        ],
+        [
+          -342.9916223,
+          195.2277856
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -342.7055471,
+        195.8183667
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -342.7055471,
+          195.8183667
+        ],
+        [
+          -342.0286468,
+          193.2045943
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -342.7055471,
+          195.8183667
+        ],
+        [
+          -342.0286468,
+          193.2045943
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -342.9081774,
+          193.010907
+        ],
+        [
+          -341.1656625,
+          193.4621738
+        ],
+        [
+          -341.1491161,
+          193.3982816
+        ],
+        [
+          -342.891631,
+          192.9470148
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -341.9346328,
+        192.8415704
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -335.4705079,
+          166.1858704
+        ],
+        [
+          -334.6476536,
+          166.3989687
+        ],
+        [
+          -334.3969498,
+          165.4309048
+        ],
+        [
+          -335.2198041,
+          165.2178066
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -334.9337288,
+        165.8083876
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -334.9337288,
+          165.8083876
+        ],
+        [
+          -335.6106291,
+          168.42216
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -334.9337288,
+          165.8083876
+        ],
+        [
+          -335.6106291,
+          168.42216
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -336.4901598,
+          168.2284727
+        ],
+        [
+          -334.7476449,
+          168.6797395
+        ],
+        [
+          -334.7310985,
+          168.6158473
+        ],
+        [
+          -336.4736134,
+          168.1645805
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-04-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -335.7046431,
+        168.7851839
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -324.659605,
+          201.0082997
+        ],
+        [
+          -323.8367507,
+          201.2213979
+        ],
+        [
+          -323.5860469,
+          200.2533341
+        ],
+        [
+          -324.4089012,
+          200.0402358
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.1228259,
+        200.6308169
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -324.1228259,
+          200.6308169
+        ],
+        [
+          -323.4459256,
+          198.0170445
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -324.1228259,
+          200.6308169
+        ],
+        [
+          -323.4459256,
+          198.0170445
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -324.3254563,
+          197.8233572
+        ],
+        [
+          -322.5829414,
+          198.2746241
+        ],
+        [
+          -322.566395,
+          198.2107318
+        ],
+        [
+          -324.3089099,
+          197.759465
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -323.3519117,
+        197.6540206
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -316.8877868,
+          170.9983207
+        ],
+        [
+          -316.0649325,
+          171.2114189
+        ],
+        [
+          -315.8142287,
+          170.2433551
+        ],
+        [
+          -316.6370829,
+          170.0302568
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -316.3510077,
+        170.6208379
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -316.3510077,
+          170.6208379
+        ],
+        [
+          -317.027908,
+          173.2346102
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -316.3510077,
+          170.6208379
+        ],
+        [
+          -317.027908,
+          173.2346102
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -317.9074387,
+          173.0409229
+        ],
+        [
+          -316.1649238,
+          173.4921898
+        ],
+        [
+          -316.1483773,
+          173.4282975
+        ],
+        [
+          -317.8908922,
+          172.9770307
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-05-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -317.1219219,
+        173.5976342
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -306.0768839,
+          205.8207499
+        ],
+        [
+          -305.2540296,
+          206.0338482
+        ],
+        [
+          -305.0033258,
+          205.0657843
+        ],
+        [
+          -305.82618,
+          204.8526861
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.5401048,
+        205.4432671
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -305.5401048,
+          205.4432671
+        ],
+        [
+          -304.8632045,
+          202.8294948
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -305.5401048,
+          205.4432671
+        ],
+        [
+          -304.8632045,
+          202.8294948
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -305.7427352,
+          202.6358074
+        ],
+        [
+          -304.0002203,
+          203.0870743
+        ],
+        [
+          -303.9836738,
+          203.0231821
+        ],
+        [
+          -305.7261887,
+          202.5719152
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -304.7691906,
+        202.4664708
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -298.3050656,
+          175.8107709
+        ],
+        [
+          -297.4822114,
+          176.0238691
+        ],
+        [
+          -297.2315076,
+          175.0558053
+        ],
+        [
+          -298.0543618,
+          174.842707
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -297.7682866,
+        175.4332881
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -297.7682866,
+          175.4332881
+        ],
+        [
+          -298.4451869,
+          178.0470605
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -297.7682866,
+          175.4332881
+        ],
+        [
+          -298.4451869,
+          178.0470605
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -299.3247176,
+          177.8533731
+        ],
+        [
+          -297.5822027,
+          178.30464
+        ],
+        [
+          -297.5656562,
+          178.2407478
+        ],
+        [
+          -299.3081711,
+          177.7894809
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-06-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -298.5392008,
+        178.4100844
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -351.3125976,
+          227.3582712
+        ],
+        [
+          -350.4897433,
+          227.5713695
+        ],
+        [
+          -350.2390395,
+          226.6033056
+        ],
+        [
+          -351.0618937,
+          226.3902074
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -350.7758185,
+        226.9807884
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -350.7758185,
+          226.9807884
+        ],
+        [
+          -350.0989182,
+          224.3670161
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -350.7758185,
+          226.9807884
+        ],
+        [
+          -350.0989182,
+          224.3670161
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -350.9784489,
+          224.1733287
+        ],
+        [
+          -349.235934,
+          224.6245956
+        ],
+        [
+          -349.2193875,
+          224.5607034
+        ],
+        [
+          -350.9619024,
+          224.1094365
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -350.0049043,
+        224.0039921
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -343.5407793,
+          197.3482922
+        ],
+        [
+          -342.7179251,
+          197.5613904
+        ],
+        [
+          -342.4672213,
+          196.5933266
+        ],
+        [
+          -343.2900755,
+          196.3802284
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -343.0040003,
+        196.9708094
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -343.0040003,
+          196.9708094
+        ],
+        [
+          -343.6809006,
+          199.5845818
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -343.0040003,
+          196.9708094
+        ],
+        [
+          -343.6809006,
+          199.5845818
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -344.5604313,
+          199.3908944
+        ],
+        [
+          -342.8179164,
+          199.8421613
+        ],
+        [
+          -342.8013699,
+          199.7782691
+        ],
+        [
+          -344.5438848,
+          199.3270022
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-07-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -343.7749145,
+        199.9476057
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -332.7325293,
+          232.1809651
+        ],
+        [
+          -331.909675,
+          232.3940633
+        ],
+        [
+          -331.6589712,
+          231.4259995
+        ],
+        [
+          -332.4818255,
+          231.2129013
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -332.1957502,
+        231.8034823
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -332.1957502,
+          231.8034823
+        ],
+        [
+          -331.5188499,
+          229.1897099
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -332.1957502,
+          231.8034823
+        ],
+        [
+          -331.5188499,
+          229.1897099
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -332.3983806,
+          228.9960226
+        ],
+        [
+          -330.6558657,
+          229.4472895
+        ],
+        [
+          -330.6393193,
+          229.3833973
+        ],
+        [
+          -332.3818342,
+          228.9321304
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -331.424836,
+        228.826686
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -324.9607111,
+          202.1709861
+        ],
+        [
+          -324.1378568,
+          202.3840843
+        ],
+        [
+          -323.887153,
+          201.4160205
+        ],
+        [
+          -324.7100072,
+          201.2029222
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -324.423932,
+        201.7935033
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -324.423932,
+          201.7935033
+        ],
+        [
+          -325.1008323,
+          204.4072756
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -324.423932,
+          201.7935033
+        ],
+        [
+          -325.1008323,
+          204.4072756
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -325.980363,
+          204.2135883
+        ],
+        [
+          -324.2378481,
+          204.6648552
+        ],
+        [
+          -324.2213016,
+          204.600963
+        ],
+        [
+          -325.9638165,
+          204.1496961
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-08-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -325.1948462,
+        204.7702996
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -314.1498082,
+          236.9934153
+        ],
+        [
+          -313.3269539,
+          237.2065136
+        ],
+        [
+          -313.0762501,
+          236.2384497
+        ],
+        [
+          -313.8991043,
+          236.0253515
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -313.6130291,
+        236.6159325
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -313.6130291,
+          236.6159325
+        ],
+        [
+          -312.9361288,
+          234.0021602
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -313.6130291,
+          236.6159325
+        ],
+        [
+          -312.9361288,
+          234.0021602
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -313.8156595,
+          233.8084728
+        ],
+        [
+          -312.0731446,
+          234.2597397
+        ],
+        [
+          -312.0565981,
+          234.1958475
+        ],
+        [
+          -313.799113,
+          233.7445806
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket--1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -312.8421149,
+        233.6391362
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-base",
+      "role": "basketball support base",
+      "shape": "polygon",
+      "minWorldY": 0.3,
+      "maxWorldY": 0.6,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -306.3779899,
+          206.9834363
+        ],
+        [
+          -305.5551357,
+          207.1965345
+        ],
+        [
+          -305.3044319,
+          206.2284707
+        ],
+        [
+          -306.1272861,
+          206.0153725
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-post",
+      "role": "basketball upright",
+      "shape": "circle",
+      "minWorldY": 0.3,
+      "maxWorldY": 4.05,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -305.8412109,
+        206.6059535
+      ],
+      "radiusM": 0.12
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-arm",
+      "role": "basketball upper support",
+      "shape": "segment",
+      "minWorldY": 3.95,
+      "maxWorldY": 4.15,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.1,
+      "polylineWorldXZ": [
+        [
+          -305.8412109,
+          206.6059535
+        ],
+        [
+          -306.5181112,
+          209.2197259
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-brace",
+      "role": "basketball inclined brace",
+      "shape": "segment",
+      "minWorldY": 2.64,
+      "maxWorldY": 3.81,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "radiusM": 0.06,
+      "polylineWorldXZ": [
+        [
+          -305.8412109,
+          206.6059535
+        ],
+        [
+          -306.5181112,
+          209.2197259
+        ]
+      ],
+      "endpointHeightsM": [
+        2.7,
+        3.75
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-board",
+      "role": "basketball backboard",
+      "shape": "polygon",
+      "minWorldY": 3.2,
+      "maxWorldY": 4.25,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "polygonWorldXZ": [
+        [
+          -307.3976419,
+          209.0260385
+        ],
+        [
+          -305.655127,
+          209.4773054
+        ],
+        [
+          -305.6385805,
+          209.4134132
+        ],
+        [
+          -307.3810954,
+          208.9621463
+        ]
+      ]
+    },
+    {
+      "id": "xjit-west-basketball-p7-court-09-basket-1-rim-net",
+      "role": "basketball rim and net",
+      "shape": "circle",
+      "minWorldY": 2.91,
+      "maxWorldY": 3.359,
+      "source": "generated from matching mesh dimensions",
+      "asBuiltVerified": false,
+      "centerWorldXZ": [
+        -306.6121251,
+        209.5827498
+      ],
+      "radiusM": 0.243
+    },
+    {
+      "id": "xjit-west-athletics-gate-old-dining-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -354.3394946347676,
+        79.70253546004236
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-athletics-gate-old-dining-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -359.33123865585003,
+        78.43565281828457
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-athletics-gate-old-dining-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -354.3394946347676,
+          79.70253546004236
+        ],
+        [
+          -359.33123865585003,
+          78.43565281828457
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-badminton-gate-field-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -335.7622488571431,
+        121.91825079815905
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-field-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -336.5004224596696,
+        124.77440200783494
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-field-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -335.7622488571431,
+          121.91825079815905
+        ],
+        [
+          -336.5004224596696,
+          124.77440200783494
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-basketball-gate-field-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -351.7496338663869,
+        184.1495930891789
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-field-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -352.5305505473867,
+        186.9943547905058
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-field-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -351.7496338663869,
+          184.1495930891789
+        ],
+        [
+          -352.5305505473867,
+          186.9943547905058
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-badminton-gate-clinic-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -274.2775337966477,
+        138.07289302249703
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-clinic-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -275.02448909633347,
+        140.92676018483502
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-badminton-gate-clinic-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -274.2775337966477,
+          138.07289302249703
+        ],
+        [
+          -275.02448909633347,
+          140.92676018483502
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    },
+    {
+      "id": "xjit-west-basketball-gate-clinic-v1-portal-post-0",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -285.8156627475052,
+        182.59047749590604
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-clinic-v1-portal-post-1",
+      "shape": "circle",
+      "centerWorldXZ": [
+        -285.0663864299935,
+        179.73721883255004
+      ],
+      "radiusM": 0.083,
+      "minWorldY": 0.3,
+      "maxWorldY": 4.43,
+      "role": "gate frame post"
+    },
+    {
+      "id": "xjit-west-basketball-gate-clinic-v1-portal-header",
+      "shape": "segment",
+      "polylineWorldXZ": [
+        [
+          -285.8156627475052,
+          182.59047749590604
+        ],
+        [
+          -285.0663864299935,
+          179.73721883255004
+        ]
+      ],
+      "radiusM": 0.045,
+      "minWorldY": 4.375,
+      "maxWorldY": 4.465,
+      "role": "overhead gate header"
+    }
+  ],
+  "preserveCurrentFootballPatch": true,
+  "footballPatchPreservation": "Preserve the currently installed independent football patch, including ground36 if installed. Never restore ground31/r12 or replace current football geometry/collisions."
+}

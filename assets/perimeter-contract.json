@@ -1,0 +1,430 @@
+{
+  "geometry": {
+    "path": "/workspace/scratch/9d92dbbd630e/perimeter-fence-tall/dist/campus_perimeter_ne_tall_spiked.glb",
+    "bytes": 17984784,
+    "sha256": "2397e931af23fdd0bce1cb56e92b68fb510ba388664c43af30b324ebce09e690",
+    "textures": 0
+  },
+  "addedFeatureIds": [
+    "xjit-perimeter-ne-connected-ground",
+    "xjit-perimeter-northeast-main-access",
+    "xjit-perimeter-dorm-access-602",
+    "xjit-perimeter-dorm-access-641",
+    "xjit-perimeter-dorm-access-674",
+    "xjit-perimeter-dorm-access-709",
+    "xjit-perimeter-gate-apron-south-main",
+    "xjit-perimeter-gate-apron-east-main",
+    "xjit-campus-visible-perimeter-fence"
+  ],
+  "expectedAddedPrimitiveCounts": {
+    "xjit-perimeter-ne-connected-ground": 1,
+    "xjit-perimeter-northeast-main-access": 1,
+    "xjit-perimeter-dorm-access-602": 1,
+    "xjit-perimeter-dorm-access-641": 1,
+    "xjit-perimeter-dorm-access-674": 1,
+    "xjit-perimeter-dorm-access-709": 1,
+    "xjit-perimeter-gate-apron-south-main": 1,
+    "xjit-perimeter-gate-apron-east-main": 1,
+    "xjit-campus-visible-perimeter-fence": 2
+  },
+  "walkSurfaceFeatureIds": [
+    "xjit-perimeter-ne-connected-ground",
+    "xjit-perimeter-northeast-main-access",
+    "xjit-perimeter-dorm-access-602",
+    "xjit-perimeter-dorm-access-641",
+    "xjit-perimeter-dorm-access-674",
+    "xjit-perimeter-dorm-access-709",
+    "xjit-perimeter-gate-apron-south-main",
+    "xjit-perimeter-gate-apron-east-main"
+  ],
+  "hideCoreFeatureIds": [
+    "xjit-legacy-perimeter-stroke"
+  ],
+  "expectedCorePrimitiveCounts": {
+    "xjit-legacy-perimeter-stroke": 1
+  },
+  "retireOldStroke": {
+    "nodeName": "Boundary line",
+    "meshName": "Boundary line mesh",
+    "primitiveCount": 1,
+    "sourceCoreSHA256": "c28c47788b107dc1b1bccf6cca2e5360170248e198822606ee559d9f3ee7c423",
+    "meshIndex": 0,
+    "positionAccessorCount": 504,
+    "positionAccessorMin": [
+      -697.23486328125,
+      0.03999999910593033,
+      -760.8937377929688
+    ],
+    "positionAccessorMax": [
+      706.578125,
+      0.14000000059604645,
+      490.6043395996094
+    ],
+    "materialName": "Limestone",
+    "reason": "Retire only the old cartographic perimeter stroke, which crosses the newly joined NE district; preserve all other ground.",
+    "indexAccessorCount": 756,
+    "worldBounds": {
+      "min": [
+        -794.1550672215702,
+        0.03999999910593033,
+        -634.5817742121428
+      ],
+      "max": [
+        794.0274809589774,
+        0.14000000059604645,
+        645.4811623698695
+      ]
+    },
+    "nodeIndex": 0
+  },
+  "fenceStats": {
+    "panels": 1633,
+    "posts": 1635,
+    "pickets": 9718,
+    "heightM": 3.3,
+    "spikes": 11353,
+    "spikesOnAllPicketsAndPosts": true
+  },
+  "groundSampler": "Refresh after geometry insertion; new walkable surfaces category=road, height0/.14/.17/.22.",
+  "preserve": [
+    "all existing buildings and their positions",
+    "pond four parcels and three cross paths",
+    "lake slopes",
+    "trees and grass",
+    "national flag",
+    "lakeside45 additions"
+  ],
+  "navigation": "Replace old navigationBoundary with supplied geometry-synchronized perimeter_navigation.json; add only perimeter-fence namespace obstacles. Existing water/building/lotus/shore namespaces unchanged.",
+  "confidence": "NE game envelope and fence detail are display estimates using existing OSM core, F0E east candidate and north road envelope; not a surveyed redline.",
+  "navigationAsset": {
+    "path": "/workspace/scratch/9d92dbbd630e/perimeter-fence-tall/dist/perimeter_navigation_tall_spiked.json",
+    "bytes": 13913,
+    "sha256": "737aedffcb55842132e756effd2ea7092c9d241ccb5ba04ea56474a5f871e19e"
+  },
+  "qa": {
+    "oldCoreAreaM2": 1372245.2946391632,
+    "oldSupportAreaM2": 9367.51024202013,
+    "newCampusSceneAreaM2": 1408394.121944387,
+    "addedGroundAreaM2": 26781.31706320364,
+    "fenceLengthM": 5183.098730366684,
+    "fenceSegments": 27,
+    "fenceBuildingOverlapM2": 0.0,
+    "newGroundOverlapExistingGroundM2": 0.0,
+    "newGroundBuildingOverlapM2": 0.0,
+    "newPathsBuildingOverlapM2": 0.0,
+    "allSurfacesValid": true,
+    "retainedAllOriginalGround": true,
+    "removedOriginalGroundM2": 0.0,
+    "allThreeDormFootprintsInsideNewBoundary": true,
+    "spineInsideNewBoundaryWithBodyClearance": true,
+    "roadWidthM": 8,
+    "dormPathsWidthM": 4,
+    "minimumRequestedBodyRadiusM": 0.5,
+    "gateFenceIntersections": [
+      0.0,
+      0.0
+    ],
+    "previousConnectionNeckEvidence": "Old core and 96×98m support touch at a near-zero triangular seam around site(577.5,607.1); old nav union did not produce a usable neighbourhood connection.",
+    "orientationLimit": "Right-up screenshot unavailable; the independently verified isolated 22/24/26 NE block is repaired, no unrelated dorm moved.",
+    "horizontalPrecision": "Existing source vertices retained; new outer scene corner and connecting display paths explicitly estimated.",
+    "oldNavComponentsAfter05mBodyInset": 2
+  },
+  "navigationQA": {
+    "radiusM": 0.5,
+    "routes": [
+      {
+        "id": "east-road-to-NE-spine",
+        "worldXZ": [
+          [
+            734.6053266809079,
+            -154.8835914474535
+          ],
+          [
+            828.4521238022418,
+            -524.1487497302733
+          ]
+        ],
+        "lengthM": 381.00390870904295,
+        "outsideOldBoundaryM": 220.04246081598018,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-602",
+        "worldXZ": [
+          [
+            802.0961991513685,
+            -420.44436144612183
+          ],
+          [
+            706.467910938526,
+            -444.287171561542
+          ]
+        ],
+        "lengthM": 98.55581718355576,
+        "outsideOldBoundaryM": 94.9256589982151,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-641",
+        "worldXZ": [
+          [
+            811.7025642110326,
+            -458.2431571758593
+          ],
+          [
+            715.902864866913,
+            -482.12870488630585
+          ]
+        ],
+        "lengthM": 98.73247583167219,
+        "outsideOldBoundaryM": 3.0622943533462728,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-674",
+        "worldXZ": [
+          [
+            819.8310269538252,
+            -490.22675356256013
+          ],
+          [
+            723.886287421702,
+            -514.1484638534137
+          ]
+        ],
+        "lengthM": 98.88195622623216,
+        "outsideOldBoundaryM": 3.0625310349707764,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-709",
+        "worldXZ": [
+          [
+            828.4521238022418,
+            -524.1487497302733
+          ],
+          [
+            732.3535537676904,
+            -548.1088142730736
+          ]
+        ],
+        "lengthM": 99.04049603864435,
+        "outsideOldBoundaryM": 99.04049603864435,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "south-main-gate",
+        "worldXZ": [
+          [
+            -116.40094579772274,
+            408.98877712890317
+          ],
+          [
+            -139.1416039840915,
+            500.19657539884685
+          ]
+        ],
+        "lengthM": 94.0,
+        "outsideOldBoundaryM": 74.38584353115222,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "east-main-gate",
+        "worldXZ": [
+          [
+            699.2808579803301,
+            -35.17345110013272
+          ],
+          [
+            767.2015588196499,
+            -18.238918408155968
+          ]
+        ],
+        "lengthM": 70.00000000000006,
+        "outsideOldBoundaryM": 53.6514269242424,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      }
+    ],
+    "allCriticalRoutesPass": true
+  },
+  "cyclingQA": {
+    "radiusM": 0.94,
+    "routes": [
+      {
+        "id": "east-road-to-NE-spine",
+        "worldXZ": [
+          [
+            734.6053266809079,
+            -154.8835914474535
+          ],
+          [
+            828.4521238022418,
+            -524.1487497302733
+          ]
+        ],
+        "lengthM": 381.00390870904295,
+        "outsideOldBoundaryM": 220.04246081598018,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-602",
+        "worldXZ": [
+          [
+            802.0961991513685,
+            -420.44436144612183
+          ],
+          [
+            706.467910938526,
+            -444.287171561542
+          ]
+        ],
+        "lengthM": 98.55581718355576,
+        "outsideOldBoundaryM": 94.9256589982151,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-641",
+        "worldXZ": [
+          [
+            811.7025642110326,
+            -458.2431571758593
+          ],
+          [
+            715.902864866913,
+            -482.12870488630585
+          ]
+        ],
+        "lengthM": 98.73247583167219,
+        "outsideOldBoundaryM": 3.0622943533462728,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-674",
+        "worldXZ": [
+          [
+            819.8310269538252,
+            -490.22675356256013
+          ],
+          [
+            723.886287421702,
+            -514.1484638534137
+          ]
+        ],
+        "lengthM": 98.88195622623216,
+        "outsideOldBoundaryM": 3.0625310349707764,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "dorm-approach-709",
+        "worldXZ": [
+          [
+            828.4521238022418,
+            -524.1487497302733
+          ],
+          [
+            732.3535537676904,
+            -548.1088142730736
+          ]
+        ],
+        "lengthM": 99.04049603864435,
+        "outsideOldBoundaryM": 99.04049603864435,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "south-main-gate",
+        "worldXZ": [
+          [
+            -116.40094579772274,
+            408.98877712890317
+          ],
+          [
+            -139.1416039840915,
+            500.19657539884685
+          ]
+        ],
+        "lengthM": 94.0,
+        "outsideOldBoundaryM": 74.38584353115222,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      },
+      {
+        "id": "east-main-gate",
+        "worldXZ": [
+          [
+            699.2808579803301,
+            -35.17345110013272
+          ],
+          [
+            767.2015588196499,
+            -18.238918408155968
+          ]
+        ],
+        "lengthM": 70.00000000000006,
+        "outsideOldBoundaryM": 53.6514269242424,
+        "outsideNewBoundaryM": 0.0,
+        "obstacleCollisions": [],
+        "waterIntersectionM": 0.0
+      }
+    ],
+    "allCriticalRoutesPass": true
+  },
+  "revision": "outer-perimeter-tall-spiked-3.3m",
+  "replacesGeometrySHA256": "bde199267201619c49a8f1a1ea2a024ecc42b47cad449a29f2bb7f0450c1f44b",
+  "heightUpgradeQA": {
+    "previousFenceOverallHeightM": 1.97,
+    "newFenceOverallHeightM": 3.3,
+    "mainBodyTopM": 3.0,
+    "picketSpearHeightM": 0.3,
+    "postSpearHeightM": 0.23,
+    "heightMeasured": false,
+    "heightBasis": "User asks clearly taller school outer fence and pointed top; 3.3 m is a display estimate, not measured present fence.",
+    "fenceOnlyFeatureChanged": true,
+    "unchangedFeatures": [
+      "xjit-perimeter-ne-connected-ground",
+      "xjit-perimeter-northeast-main-access",
+      "xjit-perimeter-dorm-access-602",
+      "xjit-perimeter-dorm-access-641",
+      "xjit-perimeter-dorm-access-674",
+      "xjit-perimeter-dorm-access-709",
+      "xjit-perimeter-gate-apron-south-main",
+      "xjit-perimeter-gate-apron-east-main"
+    ],
+    "unchangedSurfaceAccessorAndMaterialPayloads": true,
+    "navigationPlanarAndGateDataIdentical": true,
+    "obstacleHeightChanges": 27,
+    "newGLBFeatureCount": 9,
+    "newGLBPrimitiveCount": 10,
+    "fenceBoundsHeightMinMaxM": [
+      0,
+      3.299999952316284
+    ],
+    "sameFenceSegmentsSiteSHA256": "fb52aa20cb004f3a2aa5e9ccd0557e849773d3e571f7643b2fba459bb145b5a0",
+    "collisionRetestNote": "All seven .5/.94 radius tests remain valid because every XZ boundary/obstacle/gate coordinate and ground vertex is byte-identical.",
+    "unrelatedLayersModified": false
+  }
+}
